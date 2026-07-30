@@ -669,7 +669,9 @@ section {
    ========================================================================== */
 .roles-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 950px;
+    margin: 0 auto;
     gap: 30px;
 }
 
@@ -1612,7 +1614,11 @@ section {
     }
     
     .nav-actions {
-        display: none;
+        display: flex;
+    }
+    
+    .cta-btn-header {
+        display: none; /* Hide the 'Let's Connect' button on mobile if needed, or keep it */
     }
     
     .mobile-toggle.active .bar:nth-child(1) {
