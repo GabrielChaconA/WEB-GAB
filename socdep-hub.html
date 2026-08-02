@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SocDep HUB | Gabriel Chacón Portfolio</title>
+
+    <!-- Meta Description for SEO -->
+    <meta name="description"
+        content="Project details of SocDep HUB, an integral sports center management system developed by Gabriel Chacón and team.">
+    <meta name="author" content="Gabriel Chacón">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="assets/css/styles.css?v=2">
+
+    <!-- Custom Style Overrides for Mobile-First Screenshots -->
+    <style>
+        .gallery-container {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px 0;
+            width: 100%;
+        }
+        .gallery-main {
+            position: relative;
+            width: 1000px;
+            max-width: 100%;
+            aspect-ratio: 16 / 9;
+            background: transparent;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .gallery-main img {
+            height: 100%;
+            width: 100%;
+            object-fit: contain;
+            transition: opacity 0.3s ease-in-out;
+        }
+        .gallery-nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: white;
+            font-size: 1.5rem;
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            border-radius: 50%;
+            transition: all 0.3s;
+            z-index: 10;
+            backdrop-filter: blur(5px);
+        }
+        .gallery-nav:hover {
+            background: rgba(139, 92, 246, 0.3);
+            border-color: rgba(139, 92, 246, 0.5);
+            transform: translateY(-50%) scale(1.1);
+        }
+        .gallery-nav.prev {
+            left: 10px;
+        }
+        .gallery-nav.next {
+            right: 10px;
+        }
+        
+        /* Clickable zones over the image */
+        .image-click-zone {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            width: 50%;
+            z-index: 15;
+            cursor: pointer;
+        }
+        .image-click-zone.left { left: 0; }
+        .image-click-zone.right { right: 0; }
+
+        @media (max-width: 768px) {
+            .gallery-main {
+                width: 100%;
+                height: auto;
+                aspect-ratio: 16 / 9;
+                border-radius: 8px;
+            }
+            .gallery-nav.prev { left: 5px; }
+            .gallery-nav.next { right: 5px; }
+            
+            .project-detail-ctas {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            .project-detail-ctas .btn {
+                justify-content: center;
+                width: 100%;
+            }
+        }
+        
+        /* Centered layout for SocDep HUB */
+        .project-detail-grid.centered-layout {
+            grid-template-columns: 1fr;
+            max-width: 1000px;
+            margin: 50px auto 0;
+        }
+        .centered-layout .detail-main-column, 
+        .centered-layout .detail-sidebar-column {
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Background Gradient Overlay & Grid -->
+    <div class="bg-grid"></div>
+    <div class="bg-radial"></div>
+
+    <!-- Navigation Header -->
+    <header class="main-header scrolled" id="header">
+        <div class="nav-container">
+            <a href="index.html" class="brand-logo">
+                <span class="brand-text">Gabriel<span class="accent-dot">.</span>Chacón</span>
+            </a>
+
+            <div class="nav-actions">
+                <a href="index.html#portfolio-tabs" class="cta-btn-header" style="background: var(--bg-tertiary); border: 1px solid var(--color-glass-border); color: var(--color-text-primary); box-shadow: none;">
+                    ← Back to Portfolio
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main style="padding-bottom: 80px;">
+        <!-- Project Detail Header / Hero -->
+        <section class="project-detail-header">
+            <div class="section-container">
+                <div class="project-detail-meta">
+                    <span class="badge-tag primary">Laravel 11.x</span>
+                    <span class="badge-tag secondary">Vue 3.5</span>
+                    <span class="badge-tag">PostgreSQL</span>
+                    <span class="badge-tag">Redis</span>
+                    <span class="badge-tag">Docker</span>
+                </div>
+                <h1 class="project-detail-title text-gradient">SocDep HUB (Centro Deportivo)</h1>
+                <p class="project-detail-subtitle">
+                    An integral, advanced system for the operational and administrative management of a modern sports club. It centralizes user administration, facility reservations, class scheduling, sports tournaments, and childcare services.
+                </p>
+
+                <div class="project-detail-ctas">
+                    <a href="index.html#portfolio-tabs" class="btn btn-outline">
+                        ← Return to Portfolio
+                    </a>
+                </div>
+                <p style="margin-top: 20px; font-size: 0.9rem; color: var(--color-text-muted); max-width: 700px; margin-left: auto; margin-right: auto; line-height: 1.5;">
+                    <em><strong>Note:</strong> This repository is private, but showcased here as my most extensive project as Lead Backend Developer.</em>
+                </p>
+            </div>
+        </section>
+
+        <!-- Project Grid Details -->
+        <section style="padding-top: 0;">
+            <div class="section-container">
+                <div class="project-detail-grid centered-layout">
+                    
+                    <!-- Left Column: Media & Core Info -->
+                    <div class="detail-main-column">
+
+                        <div>
+                            <!-- System Overview -->
+                            <div class="detail-section-card">
+                                <h3 class="detail-section-title">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"></path>
+                                        <line x1="4" y1="22" x2="4" y2="15"></line>
+                                    </svg>
+                                    System Overview &amp; Roles
+                                </h3>
+                                <div class="detail-description">
+                                    <p>
+                                        <strong>SocDep HUB</strong> brings together clients (partners), managers, and instructors into a unified platform built on a modern, high-performance tech stack utilizing Laravel Octane + RoadRunner. The system implements robust access control based on three core profiles:
+                                    </p>
+                                    
+                                    <ul class="bullet-list">
+                                        <li><strong>Partner (Socio):</strong> Consumers of the club's services. They have a unified agenda for space reservations and class enrollments, childcare registration, tournament tracking, and system notifications.</li>
+                                        <li><strong>Manager (Gerente):</strong> Total operational control with a powerful BI Dashboard (Chart.js + API), user management, childcare history tracking, sanctions rules, class scheduling, and max tournament management.</li>
+                                        <li><strong>Instructor / Referee:</strong> Personal schedules for classes, attendance tracking, referee availability declaration, and match results reporting for validation.</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <!-- Interactive Screenshot Gallery -->
+                            <div class="gallery-container" style="margin-top: 40px; margin-bottom: 40px;">
+                                <button class="gallery-nav prev" id="btn-prev">❮</button>
+                                <div class="gallery-main">
+                                    <div class="image-click-zone left" id="zone-prev"></div>
+                                    <div class="image-click-zone right" id="zone-next"></div>
+                                    <img id="main-gallery-image" src="assets/respository images/Soc dep hub/Screenshot 2026-08-02 012535.png" alt="System View 1">
+                                </div>
+                                <button class="gallery-nav next" id="btn-next">❯</button>
+                            </div>
+
+                            <!-- Modules & Functionality -->
+                            <div class="detail-section-card">
+                                <h3 class="detail-section-title">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="3" y="3" width="7" height="7"></rect>
+                                        <rect x="14" y="3" width="7" height="7"></rect>
+                                        <rect x="14" y="14" width="7" height="7"></rect>
+                                        <rect x="3" y="14" width="7" height="7"></rect>
+                                    </svg>
+                                    Core Functionalities
+                                </h3>
+                                <div class="detail-description">
+                                    <div class="modes-grid">
+                                        <div class="mode-card">
+                                            <h4>Collaborative Tournaments</h4>
+                                            <p>Complete lifecycle from managers creating tournaments (brackets, referee assignments) to partners forming teams and instructors reporting match outcomes.</p>
+                                        </div>
+                                        <div class="mode-card">
+                                            <h4>Class State Machine</h4>
+                                            <p>A template-based drafting system for managers to publish classes, mapped through a state machine that updates sessions dynamically (Available ➡️ Full ➡️ In Progress ➡️ Finished).</p>
+                                        </div>
+                                        <div class="mode-card">
+                                            <h4>Childcare (Ludoteca)</h4>
+                                            <p>Real-time tracking of minors in the childcare service, providing parents with status updates and managers with historical usage metrics.</p>
+                                        </div>
+                                        <div class="mode-card">
+                                            <h4>Business Intelligence</h4>
+                                            <p>Dynamic BI Dashboards displaying vital KPIs, usage stats, and operational metrics directly in the frontend using Chart.js.</p>
+                                        </div>
+                                        <div class="mode-card">
+                                            <h4>Automations (Cron & Queues)</h4>
+                                            <p>Background tasks that wipe expired reservations, compute "No-Shows" applying automated sanctions, send SMTP emails via Redis queues, and more.</p>
+                                        </div>
+                                        <div class="mode-card">
+                                            <h4>Security & Architecture</h4>
+                                            <p>Medium-High security standard utilizing Laravel Sanctum (Stateful), strict CORS isolation, Eloquent prepared statements against SQLi, and Form Requests data validation.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Development Team -->
+                            <div class="detail-section-card">
+                                <h3 class="detail-section-title">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                        <circle cx="9" cy="7" r="4"></circle>
+                                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                                    </svg>
+                                    Development Team
+                                </h3>
+                                <div class="detail-description">
+                                    <p>
+                                        This massive project was built and designed collectively by:
+                                    </p>
+                                    <ul class="bullet-list">
+                                        <li><strong>Gabriel Chacón Arellano:</strong> Principal Backend Developer & Special Functionalities.</li>
+                                        <li><strong>Edgar Daniel Martinez López:</strong> Architecture Developer & Scrum Master.</li>
+                                        <li><strong>Ramirez Morales Israel:</strong> Principal Frontend Developer.</li>
+                                        <li><strong>Rangel Moreno Jorge Mateo:</strong> Support & Fullstack Developer.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Sidebar Details -->
+                    <div class="detail-sidebar-column">
+                        
+                        <!-- Tech Stack Tags -->
+                        <div class="detail-section-card">
+                            <h3 class="detail-section-title">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="16 18 22 12 16 6"></polyline>
+                                    <polyline points="8 6 2 12 8 18"></polyline>
+                                </svg>
+                                Technologies Used
+                            </h3>
+                            <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 15px;">
+                                <span class="tag" style="background: rgba(255, 45, 32, 0.1); color: #ff2d20; border-color: rgba(255, 45, 32, 0.2);">Laravel 11.x</span>
+                                <span class="tag" style="background: rgba(65, 184, 131, 0.1); color: #41b883; border-color: rgba(65, 184, 131, 0.2);">Vue 3.5</span>
+                                <span class="tag">PostgreSQL</span>
+                                <span class="tag">Redis</span>
+                                <span class="tag">MongoDB</span>
+                                <span class="tag">Docker</span>
+                                <span class="tag">Octane + RoadRunner</span>
+                                <span class="tag">TailwindCSS v4</span>
+                                <span class="tag">PrimeVue</span>
+                                <span class="tag">Chart.js</span>
+                            </div>
+                        </div>
+
+                        <!-- Infrastructure -->
+                        <div class="detail-section-card">
+                            <h3 class="detail-section-title">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="4 17 10 11 4 5"></polyline>
+                                    <line x1="12" y1="19" x2="20" y2="19"></line>
+                                </svg>
+                                Infrastructure & DevOps
+                            </h3>
+                            <div class="detail-description" style="font-size: 0.95rem;">
+                                <p>The entire environment relies on Docker & Docker Compose for guaranteed parity across development and production.</p>
+                                <ul class="bullet-list" style="margin-top: 10px;">
+                                    <li>Containerized Postgres & Redis</li>
+                                    <li>Containerized Laravel App & Vite frontend</li>
+                                    <li>Automated Task Scheduling running in parallel</li>
+                                    <li>Queue workers running in isolated services</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Area -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2026 Gabriel Chacón. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="https://github.com/GabrielChaconA" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a href="https://www.linkedin.com/in/gabriel-chac%C3%B3n-arellano-29ab29257/" target="_blank"
+                        rel="noopener noreferrer">LinkedIn</a>
+                    <a href="index.html" rel="noopener noreferrer">Portfolio</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Interactive Gallery Logic
+            const mainImg = document.getElementById('main-gallery-image');
+            const btnPrev = document.getElementById('btn-prev');
+            const btnNext = document.getElementById('btn-next');
+            const zonePrev = document.getElementById('zone-prev');
+            const zoneNext = document.getElementById('zone-next');
+
+            const images = [
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 012535.png', alt: 'System View 1' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 012556.png', alt: 'System View 2' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013158.png', alt: 'System View 3' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013259.png', alt: 'System View 4' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013457.png', alt: 'System View 5' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013506.png', alt: 'System View 6' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013513.png', alt: 'System View 7' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013525.png', alt: 'System View 8' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013538.png', alt: 'System View 9' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013555.png', alt: 'System View 10' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013602.png', alt: 'System View 11' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013610.png', alt: 'System View 12' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013619.png', alt: 'System View 13' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013630.png', alt: 'System View 14' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013634.png', alt: 'System View 15' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013645.png', alt: 'System View 16' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013655.png', alt: 'System View 17' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013726.png', alt: 'System View 18' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013733.png', alt: 'System View 19' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013739.png', alt: 'System View 20' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013745.png', alt: 'System View 21' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013752.png', alt: 'System View 22' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013855.png', alt: 'System View 23' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013909.png', alt: 'System View 24' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013915.png', alt: 'System View 25' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013924.png', alt: 'System View 26' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013937.png', alt: 'System View 27' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013943.png', alt: 'System View 28' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013949.png', alt: 'System View 29' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013958.png', alt: 'System View 30' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 014004.png', alt: 'System View 31' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 014017.png', alt: 'System View 32' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 014025.png', alt: 'System View 33' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 014036.png', alt: 'System View 34' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 014046.png', alt: 'System View 35' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 014053.png', alt: 'System View 36' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 014102.png', alt: 'System View 37' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 014109.png', alt: 'System View 38' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 014117.png', alt: 'System View 39' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 014126.png', alt: 'System View 40' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 014133.png', alt: 'System View 41' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 014143.png', alt: 'System View 42' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 014159.png', alt: 'System View 43' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 014247.png', alt: 'System View 44' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 014330.png', alt: 'System View 45' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 014341.png', alt: 'System View 46' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 014347.png', alt: 'System View 47' },
+                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 014406.png', alt: 'System View 48' }
+            ];
+
+            let currentIndex = 0;
+
+            const changeImage = (newIndex) => {
+                if (newIndex < 0) newIndex = images.length - 1;
+                if (newIndex >= images.length) newIndex = 0;
+                currentIndex = newIndex;
+
+                mainImg.style.opacity = '0';
+                setTimeout(() => {
+                    mainImg.src = images[currentIndex].src;
+                    mainImg.alt = images[currentIndex].alt;
+                    mainImg.style.opacity = '1';
+                }, 200);
+            };
+
+            btnPrev.addEventListener('click', () => changeImage(currentIndex - 1));
+            btnNext.addEventListener('click', () => changeImage(currentIndex + 1));
+            zonePrev.addEventListener('click', () => changeImage(currentIndex - 1));
+            zoneNext.addEventListener('click', () => changeImage(currentIndex + 1));
+        });
+    </script>
+</body>
+
+</html>
