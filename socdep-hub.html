@@ -6,179 +6,141 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SocDep HUB | Gabriel Chacón Portfolio</title>
 
-    <!-- Meta Description for SEO -->
     <meta name="description"
         content="Project details of SocDep HUB, an integral sports center management system developed by Gabriel Chacón and team.">
     <meta name="author" content="Gabriel Chacón">
+    <meta name="theme-color" content="#07090c">
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
 
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
         rel="stylesheet">
 
-    <!-- Custom Stylesheet -->
-    <link rel="stylesheet" href="assets/css/styles.css?v=2">
-
-    <!-- Custom Style Overrides for Mobile-First Screenshots -->
-    <style>
-        .gallery-container {
-            position: relative;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            padding: 20px 0;
-            width: 100%;
-        }
-        .gallery-main {
-            position: relative;
-            width: 1000px;
-            max-width: 100%;
-            aspect-ratio: 16 / 9;
-            background: transparent;
-            border-radius: 12px;
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
-            overflow: hidden;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-        .gallery-main img {
-            height: 100%;
-            width: 100%;
-            object-fit: contain;
-            transition: opacity 0.3s ease-in-out;
-        }
-        .gallery-nav {
-            position: absolute;
-            top: 50%;
-            transform: translateY(-50%);
-            background: rgba(255, 255, 255, 0.05);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            color: white;
-            font-size: 1.5rem;
-            width: 50px;
-            height: 50px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            cursor: pointer;
-            border-radius: 50%;
-            transition: all 0.3s;
-            z-index: 10;
-            backdrop-filter: blur(5px);
-        }
-        .gallery-nav:hover {
-            background: rgba(139, 92, 246, 0.3);
-            border-color: rgba(139, 92, 246, 0.5);
-            transform: translateY(-50%) scale(1.1);
-        }
-        .gallery-nav.prev {
-            left: 10px;
-        }
-        .gallery-nav.next {
-            right: 10px;
-        }
-        
-        /* Clickable zones over the image */
-        .image-click-zone {
-            position: absolute;
-            top: 0;
-            bottom: 0;
-            width: 50%;
-            z-index: 15;
-            cursor: pointer;
-        }
-        .image-click-zone.left { left: 0; }
-        .image-click-zone.right { right: 0; }
-
-        @media (max-width: 768px) {
-            .gallery-main {
-                width: 100%;
-                height: auto;
-                aspect-ratio: 16 / 9;
-                border-radius: 8px;
-            }
-            .gallery-nav.prev { left: 5px; }
-            .gallery-nav.next { right: 5px; }
-            
-            .project-detail-ctas {
-                flex-direction: column;
-                align-items: stretch;
-            }
-            .project-detail-ctas .btn {
-                justify-content: center;
-                width: 100%;
-            }
-        }
-        
-        /* Centered layout for SocDep HUB */
-        .project-detail-grid.centered-layout {
-            grid-template-columns: 1fr;
-            max-width: 1000px;
-            margin: 50px auto 0;
-        }
-        .centered-layout .detail-main-column, 
-        .centered-layout .detail-sidebar-column {
-            width: 100%;
-        }
-    </style>
+    <link rel="stylesheet" href="assets/css/styles.css?v=6">
 </head>
 
 <body>
-    <!-- Background Gradient Overlay & Grid -->
-    <div class="bg-grid"></div>
-    <div class="bg-radial"></div>
+    <a class="skip-link" href="#content">Skip to content</a>
 
-    <!-- Navigation Header -->
-    <header class="main-header scrolled" id="header">
-        <div class="nav-container">
-            <a href="index.html" class="brand-logo">
-                <span class="brand-text">Gabriel<span class="accent-dot">.</span>Chacón</span>
+    <header class="site-header is-solid" id="header">
+        <div class="container site-header__bar">
+            <a href="index.html" class="brand" aria-label="Gabriel Chacón — portfolio home">
+                <span class="brand__name">Gabriel<span class="brand__dot">.</span>Chacón</span>
+                <span class="brand__tag">Systems · Backend · AI</span>
             </a>
-
-            <div class="nav-actions">
-                <a href="index.html#portfolio-tabs" class="cta-btn-header" style="background: var(--bg-tertiary); border: 1px solid var(--color-glass-border); color: var(--color-text-primary); box-shadow: none;">
-                    ← Back to Portfolio
-                </a>
+            <div class="site-header__actions">
+                <a href="index.html#projects" class="btn btn--ghost btn--sm btn--keep"><span class="i i--arrow-l"></span>All projects</a>
             </div>
         </div>
     </header>
 
-    <!-- Main Content Area -->
-    <main style="padding-bottom: 80px;">
-        <!-- Project Detail Header / Hero -->
-        <section class="project-detail-header">
-            <div class="section-container">
-                <div class="project-detail-meta">
-                    <span class="badge-tag primary">Laravel 11.x</span>
-                    <span class="badge-tag secondary">Vue 3.5</span>
-                    <span class="badge-tag">PostgreSQL</span>
-                    <span class="badge-tag">Redis</span>
-                    <span class="badge-tag">Docker</span>
-                </div>
-                <h1 class="project-detail-title text-gradient">SocDep HUB (Centro Deportivo)</h1>
-                <p class="project-detail-subtitle">
-                    An integral, advanced system for the operational and administrative management of a modern sports club. It centralizes user administration, facility reservations, class scheduling, sports tournaments, and childcare services.
-                </p>
+    <main id="content">
+        <section class="band case-hero">
+            <div class="hero__grid" aria-hidden="true"></div>
+            <div class="container">
+                <nav class="breadcrumb label" aria-label="Breadcrumb">
+                    <a href="index.html">Portfolio</a><span aria-hidden="true">/</span>
+                    <a href="index.html#projects">Projects</a><span aria-hidden="true">/</span>
+                    <span aria-current="page">SocDep HUB</span>
+                </nav>
 
-                <div class="project-detail-ctas">
-                    <a href="index.html#portfolio-tabs" class="btn btn-outline">
-                        ← Return to Portfolio
-                    </a>
+                <div class="case-hero__head">
+                    <div>
+                        <p class="eyebrow"><span class="eyebrow__index">Case 01</span>Sports club management</p>
+                        <h1 class="case-hero__title">SocDep HUB</h1>
+                        <p class="lead case-hero__lead">An integral, advanced system for the operational and administrative management of a modern sports club. It centralizes user administration, facility reservations, class scheduling, sports tournaments, and childcare services.</p>
+                    </div>
+                    <div class="case-hero__side">
+                        <dl class="specs">
+                            <div><dt>Role</dt><dd>Principal Backend Developer</dd></div>
+                            <div><dt>Team</dt><dd>4 developers</dd></div>
+                            <div><dt>Repository</dt><dd>Private</dd></div>
+                        </dl>
+                        <ul class="chips">
+                            <li class="chip">Laravel 11.x</li>
+                            <li class="chip">Vue 3.5</li>
+                            <li class="chip">PostgreSQL</li>
+                            <li class="chip">Redis</li>
+                            <li class="chip">Docker</li>
+                        </ul>
+                    </div>
                 </div>
-                <p style="margin-top: 20px; font-size: 0.9rem; color: var(--color-text-muted); max-width: 700px; margin-left: auto; margin-right: auto; line-height: 1.5;">
-                    <em><strong>Note:</strong> This repository is private, but showcased here as my most extensive project as Lead Backend Developer.</em>
-                </p>
+                <p class="case-hero__note"><strong>Note</strong>This repository is private, but showcased here as my most extensive project as Lead Backend Developer.</p>
+
+                <div class="case-gallery" data-reveal>
+                    <div class="carousel" data-carousel>
+                        <div class="frame">
+                            <div class="frame__bar">
+                                <div class="frame__dots" aria-hidden="true"><i></i><i></i><i></i></div>
+                                <span class="frame__url">socdep-hub / club-operations</span>
+                                <span class="carousel__count" aria-live="polite"></span>
+                            </div>
+                            <div class="carousel__viewport">
+                                <ul class="carousel__track" aria-label="SocDep HUB screenshots">
+                                    <li class="carousel__slide" data-caption="Partner home &amp; active tournaments"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20013457.png" alt="SocDep HUB — partner home &amp; active tournaments" width="1900" height="948"></li>
+                                    <li class="carousel__slide" data-caption="Manager control panel"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20013158.png" alt="SocDep HUB — manager control panel" width="1915" height="951" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Tournament pre-registration"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20012556.png" alt="SocDep HUB — tournament pre-registration" width="1910" height="949" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Platform screen"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20013259.png" alt="SocDep HUB — platform screen" width="1914" height="949" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Platform screen"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20013506.png" alt="SocDep HUB — platform screen" width="1904" height="944" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Platform screen"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20013513.png" alt="SocDep HUB — platform screen" width="1915" height="949" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Platform screen"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20013525.png" alt="SocDep HUB — platform screen" width="1907" height="948" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Platform screen"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20013538.png" alt="SocDep HUB — platform screen" width="1908" height="951" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Platform screen"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20013555.png" alt="SocDep HUB — platform screen" width="1905" height="948" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Platform screen"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20013602.png" alt="SocDep HUB — platform screen" width="1901" height="949" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Platform screen"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20013610.png" alt="SocDep HUB — platform screen" width="1900" height="951" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Platform screen"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20013619.png" alt="SocDep HUB — platform screen" width="1915" height="952" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Notifications panel"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20013634.png" alt="SocDep HUB — notifications panel" width="382" height="430" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Partner profile &amp; sanctions status"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20013645.png" alt="SocDep HUB — partner profile &amp; sanctions status" width="1894" height="949" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Platform screen"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20013655.png" alt="SocDep HUB — platform screen" width="1900" height="949" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Platform screen"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20013726.png" alt="SocDep HUB — platform screen" width="1896" height="949" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Platform screen"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20013733.png" alt="SocDep HUB — platform screen" width="1913" height="951" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Platform screen"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20013745.png" alt="SocDep HUB — platform screen" width="1902" height="947" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Platform screen"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20013752.png" alt="SocDep HUB — platform screen" width="1904" height="951" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Platform screen"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20013855.png" alt="SocDep HUB — platform screen" width="1910" height="947" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Childcare shift scheduling"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20013909.png" alt="SocDep HUB — childcare shift scheduling" width="1913" height="954" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Platform screen"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20013915.png" alt="SocDep HUB — platform screen" width="1915" height="952" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Platform screen"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20013924.png" alt="SocDep HUB — platform screen" width="1909" height="950" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Platform screen"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20013937.png" alt="SocDep HUB — platform screen" width="1917" height="951" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Platform screen"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20013943.png" alt="SocDep HUB — platform screen" width="1919" height="949" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Platform screen"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20013949.png" alt="SocDep HUB — platform screen" width="1918" height="947" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Platform screen"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20013958.png" alt="SocDep HUB — platform screen" width="1912" height="950" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Platform screen"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20014004.png" alt="SocDep HUB — platform screen" width="1914" height="954" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Platform screen"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20014017.png" alt="SocDep HUB — platform screen" width="1916" height="952" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Platform screen"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20014025.png" alt="SocDep HUB — platform screen" width="1912" height="941" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Platform screen"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20014036.png" alt="SocDep HUB — platform screen" width="1915" height="949" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Platform screen"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20014046.png" alt="SocDep HUB — platform screen" width="1919" height="951" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Platform screen"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20014053.png" alt="SocDep HUB — platform screen" width="1916" height="948" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Platform screen"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20014102.png" alt="SocDep HUB — platform screen" width="1916" height="949" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Platform screen"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20014109.png" alt="SocDep HUB — platform screen" width="1915" height="946" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Platform screen"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20014117.png" alt="SocDep HUB — platform screen" width="1915" height="950" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Platform screen"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20014126.png" alt="SocDep HUB — platform screen" width="1919" height="950" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Platform screen"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20014133.png" alt="SocDep HUB — platform screen" width="1916" height="952" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Platform screen"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20014143.png" alt="SocDep HUB — platform screen" width="1917" height="950" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Manager account menu"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20014159.png" alt="SocDep HUB — manager account menu" width="274" height="224" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Executive BI report (PDF export)"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20014247.png" alt="SocDep HUB — executive bi report (pdf export)" width="1916" height="949" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Platform screen"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20014330.png" alt="SocDep HUB — platform screen" width="1918" height="950" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Platform screen"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20014341.png" alt="SocDep HUB — platform screen" width="1918" height="953" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Platform screen"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20014347.png" alt="SocDep HUB — platform screen" width="1916" height="948" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Platform screen"><img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20014406.png" alt="SocDep HUB — platform screen" width="1911" height="948" loading="lazy"></li>
+                                </ul>
+                                <button type="button" class="carousel__nav carousel__nav--prev" data-carousel-prev aria-label="Previous image"><span class="i i--arrow-l"></span></button>
+                                <button type="button" class="carousel__nav carousel__nav--next" data-carousel-next aria-label="Next image"><span class="i i--arrow-r"></span></button>
+                            </div>
+                        </div>
+                        <div class="carousel__footer">
+                            <p class="carousel__caption"></p>
+                            <div class="carousel__progress"></div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
 
-        <!-- Project Grid Details -->
-        <section style="padding-top: 0;">
-            <div class="section-container">
-                <div class="project-detail-grid centered-layout">
+        <section class="band section">
+            <div class="container">
+                <div class="project-detail-grid">
                     
                     <!-- Left Column: Media & Core Info -->
                     <div class="detail-main-column">
@@ -206,17 +168,6 @@
                                 </div>
                             </div>
 
-                            <!-- Interactive Screenshot Gallery -->
-                            <div class="gallery-container" style="margin-top: 40px; margin-bottom: 40px;">
-                                <button class="gallery-nav prev" id="btn-prev">❮</button>
-                                <div class="gallery-main">
-                                    <div class="image-click-zone left" id="zone-prev"></div>
-                                    <div class="image-click-zone right" id="zone-next"></div>
-                                    <img id="main-gallery-image" src="assets/respository images/Soc dep hub/Screenshot 2026-08-02 012535.png" alt="System View 1">
-                                </div>
-                                <button class="gallery-nav next" id="btn-next">❯</button>
-                            </div>
-
                             <!-- Modules & Functionality -->
                             <div class="detail-section-card">
                                 <h3 class="detail-section-title">
@@ -236,7 +187,7 @@
                                         </div>
                                         <div class="mode-card">
                                             <h4>Class State Machine</h4>
-                                            <p>A template-based drafting system for managers to publish classes, mapped through a state machine that updates sessions dynamically (Available ➡️ Full ➡️ In Progress ➡️ Finished).</p>
+                                            <p>A template-based drafting system for managers to publish classes, mapped through a state machine that updates sessions dynamically (Available → Full → In Progress → Finished).</p>
                                         </div>
                                         <div class="mode-card">
                                             <h4>Childcare (Ludoteca)</h4>
@@ -297,9 +248,9 @@
                                 </svg>
                                 Technologies Used
                             </h3>
-                            <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 15px;">
-                                <span class="tag" style="background: rgba(255, 45, 32, 0.1); color: #ff2d20; border-color: rgba(255, 45, 32, 0.2);">Laravel 11.x</span>
-                                <span class="tag" style="background: rgba(65, 184, 131, 0.1); color: #41b883; border-color: rgba(65, 184, 131, 0.2);">Vue 3.5</span>
+                            <div class="tag-list">
+                                <span class="tag">Laravel 11.x</span>
+                                <span class="tag">Vue 3.5</span>
                                 <span class="tag">PostgreSQL</span>
                                 <span class="tag">Redis</span>
                                 <span class="tag">MongoDB</span>
@@ -320,9 +271,9 @@
                                 </svg>
                                 Infrastructure & DevOps
                             </h3>
-                            <div class="detail-description" style="font-size: 0.95rem;">
+                            <div class="detail-description">
                                 <p>The entire environment relies on Docker & Docker Compose for guaranteed parity across development and production.</p>
-                                <ul class="bullet-list" style="margin-top: 10px;">
+                                <ul class="bullet-list">
                                     <li>Containerized Postgres & Redis</li>
                                     <li>Containerized Laravel App & Vite frontend</li>
                                     <li>Automated Task Scheduling running in parallel</li>
@@ -338,103 +289,20 @@
         </section>
     </main>
 
-    <!-- Footer Area -->
-    <footer class="main-footer">
-        <div class="footer-container">
-            <div class="footer-bottom">
-                <p class="copyright">&copy; 2026 Gabriel Chacón. All rights reserved.</p>
-                <div class="footer-links">
-                    <a href="https://github.com/GabrielChaconA" target="_blank" rel="noopener noreferrer">GitHub</a>
-                    <a href="https://www.linkedin.com/in/gabriel-chac%C3%B3n-arellano-29ab29257/" target="_blank"
-                        rel="noopener noreferrer">LinkedIn</a>
-                    <a href="index.html" rel="noopener noreferrer">Portfolio</a>
+    <footer class="band site-footer site-footer--compact">
+        <div class="container">
+            <div class="site-footer__meta">
+                <p>&copy; 2026 Gabriel Chacón. All rights reserved.</p>
+                <div class="site-footer__meta-links">
+                    <a href="https://github.com/GabrielChaconA" target="_blank" rel="noopener noreferrer">GitHub <span class="i i--arrow-ur"></span></a>
+                    <a href="https://www.linkedin.com/in/gabriel-chac%C3%B3n-arellano-29ab29257/" target="_blank" rel="noopener noreferrer">LinkedIn <span class="i i--arrow-ur"></span></a>
+                    <a href="index.html">Portfolio</a>
                 </div>
             </div>
         </div>
     </footer>
 
-    <!-- Interactive Script -->
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            // Interactive Gallery Logic
-            const mainImg = document.getElementById('main-gallery-image');
-            const btnPrev = document.getElementById('btn-prev');
-            const btnNext = document.getElementById('btn-next');
-            const zonePrev = document.getElementById('zone-prev');
-            const zoneNext = document.getElementById('zone-next');
-
-            const images = [
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 012535.png', alt: 'System View 1' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 012556.png', alt: 'System View 2' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013158.png', alt: 'System View 3' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013259.png', alt: 'System View 4' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013457.png', alt: 'System View 5' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013506.png', alt: 'System View 6' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013513.png', alt: 'System View 7' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013525.png', alt: 'System View 8' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013538.png', alt: 'System View 9' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013555.png', alt: 'System View 10' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013602.png', alt: 'System View 11' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013610.png', alt: 'System View 12' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013619.png', alt: 'System View 13' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013630.png', alt: 'System View 14' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013634.png', alt: 'System View 15' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013645.png', alt: 'System View 16' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013655.png', alt: 'System View 17' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013726.png', alt: 'System View 18' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013733.png', alt: 'System View 19' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013739.png', alt: 'System View 20' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013745.png', alt: 'System View 21' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013752.png', alt: 'System View 22' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013855.png', alt: 'System View 23' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013909.png', alt: 'System View 24' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013915.png', alt: 'System View 25' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013924.png', alt: 'System View 26' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013937.png', alt: 'System View 27' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013943.png', alt: 'System View 28' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013949.png', alt: 'System View 29' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 013958.png', alt: 'System View 30' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 014004.png', alt: 'System View 31' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 014017.png', alt: 'System View 32' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 014025.png', alt: 'System View 33' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 014036.png', alt: 'System View 34' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 014046.png', alt: 'System View 35' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 014053.png', alt: 'System View 36' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 014102.png', alt: 'System View 37' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 014109.png', alt: 'System View 38' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 014117.png', alt: 'System View 39' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 014126.png', alt: 'System View 40' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 014133.png', alt: 'System View 41' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 014143.png', alt: 'System View 42' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 014159.png', alt: 'System View 43' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 014247.png', alt: 'System View 44' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 014330.png', alt: 'System View 45' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 014341.png', alt: 'System View 46' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 014347.png', alt: 'System View 47' },
-                { src: 'assets/respository images/Soc dep hub/Screenshot 2026-08-02 014406.png', alt: 'System View 48' }
-            ];
-
-            let currentIndex = 0;
-
-            const changeImage = (newIndex) => {
-                if (newIndex < 0) newIndex = images.length - 1;
-                if (newIndex >= images.length) newIndex = 0;
-                currentIndex = newIndex;
-
-                mainImg.style.opacity = '0';
-                setTimeout(() => {
-                    mainImg.src = images[currentIndex].src;
-                    mainImg.alt = images[currentIndex].alt;
-                    mainImg.style.opacity = '1';
-                }, 200);
-            };
-
-            btnPrev.addEventListener('click', () => changeImage(currentIndex - 1));
-            btnNext.addEventListener('click', () => changeImage(currentIndex + 1));
-            zonePrev.addEventListener('click', () => changeImage(currentIndex - 1));
-            zoneNext.addEventListener('click', () => changeImage(currentIndex + 1));
-        });
-    </script>
+    <script src="assets/js/script.js?v=6"></script>
 </body>
 
 </html>

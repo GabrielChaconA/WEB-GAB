@@ -6,152 +6,147 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Gabriel Chacón | Systems Engineer &amp; Backend Developer Portfolio</title>
 
-    <!-- Meta Description for SEO -->
     <meta name="description"
         content="Portfolio of Gabriel Chacón, Systems Engineering student, Project Manager &amp; Backend Lead. Specializing in scalable software, backend systems, database modeling, and AI.">
     <meta name="keywords"
         content="Gabriel Chacón, Systems Engineering, Backend Lead, Project Manager, Software Developer, Java, Python, Database Engineer, Portfolio">
     <meta name="author" content="Gabriel Chacón">
+    <meta name="theme-color" content="#07090c">
 
-    <!-- Open Graph Metadata for Social Sharing -->
     <meta property="og:title" content="Gabriel Chacón | Systems Engineering &amp; Backend Lead">
     <meta property="og:description"
-        content="Backend Lead, and Systems Engineering Student building scalable backend systems, databases, and AI solutions.">
-    <meta property="og:image" content="https://gabrielchacona.github.io/portfolio/assets/images/gabo-profile.jpeg">
+        content="Backend Lead and Systems Engineering student building scalable backend systems, databases, and AI solutions.">
+    <meta property="og:image" content="https://gabrielchacona.github.io/portfolio/assets/images/gabriel-chacon.jpg">
     <meta property="og:type" content="website">
-    <link rel="icon" type="image/jpeg" href="assets/images/gabo-profile.jpeg">
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
 
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
         rel="stylesheet">
 
-    <!-- Custom Stylesheet -->
-    <link rel="stylesheet" href="assets/css/styles.css?v=2">
+    <link rel="stylesheet" href="assets/css/styles.css?v=8">
 </head>
 
 <body>
-    <!-- Background Gradient Overlay & Grid -->
-    <div class="bg-grid"></div>
-    <div class="bg-radial"></div>
+    <a class="skip-link" href="#content">Skip to content</a>
 
-    <!-- Navigation Header -->
-    <header class="main-header" id="header">
-        <div class="nav-container">
-            <a href="#" class="brand-logo">
-                <span class="brand-text">Gabriel<span class="accent-dot">.</span>Chacón</span>
+    <!-- ================================================================ Header -->
+    <header class="site-header" id="header">
+        <div class="container site-header__bar">
+            <a href="#top" class="brand" aria-label="Gabriel Chacón — back to top">
+                <span class="brand__name">Gabriel<span class="brand__dot">.</span>Chacón</span>
+                <span class="brand__tag">Systems · Backend · AI</span>
             </a>
 
-            <nav class="nav-menu" id="nav-menu">
-                <ul>
-                    <li><a href="#about" class="nav-link">About</a></li>
-                    <li><a href="#skills" class="nav-link">Skills</a></li>
-                    <li><a href="#portfolio-tabs" class="nav-link">Work</a></li>
-                    <li><a href="#roles" class="nav-link">Experience</a></li>
-                    <li><a href="#education" class="nav-link">Education</a></li>
-                    <li><a href="#contact" class="nav-link">Contact</a></li>
+            <nav class="site-nav" id="site-nav" aria-label="Main">
+                <ul class="site-nav__list">
+                    <li><a href="#about" class="site-nav__link"><span class="site-nav__num">01</span>About</a></li>
+                    <li><a href="#skills" class="site-nav__link"><span class="site-nav__num">02</span>Skills</a></li>
+                    <li><a href="#projects" class="site-nav__link"><span class="site-nav__num">03</span>Projects</a></li>
+                    <li><a href="#experience" class="site-nav__link"><span class="site-nav__num">04</span>Experience</a></li>
+                    <li><a href="#education" class="site-nav__link"><span class="site-nav__num">05</span>Education</a></li>
+                    <li><a href="#contact" class="site-nav__link"><span class="site-nav__num">07</span>Contact</a></li>
                 </ul>
+                <div class="site-nav__foot">
+                    <a href="assets/cv/Gabriel_Chacon_Arellano_Resume.pdf" download="Gabriel_Chacon_Arellano_Resume.pdf"
+                        class="btn btn--primary" style="width: 100%;">
+                        Download résumé <span class="i i--download"></span>
+                    </a>
+                </div>
             </nav>
 
-            <div class="nav-actions">
-                <a href="#contact" class="cta-btn-header">Let's Connect</a>
-                <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation Menu">
-                    <span class="bar"></span>
-                    <span class="bar"></span>
-                    <span class="bar"></span>
+            <div class="site-header__actions">
+                <a href="assets/cv/Gabriel_Chacon_Arellano_Resume.pdf" download="Gabriel_Chacon_Arellano_Resume.pdf"
+                    class="btn btn--ghost btn--sm">Résumé <span class="i i--download"></span></a>
+                <a href="#contact" class="btn btn--primary btn--sm">Let's connect</a>
+                <button type="button" class="nav-toggle" aria-controls="site-nav" aria-expanded="false"
+                    aria-label="Open menu">
+                    <span></span><span></span>
                 </button>
             </div>
         </div>
     </header>
 
-    <!-- Main Content Area -->
-    <main>
-        <!-- Hero Section -->
-        <section class="hero-section" id="home">
-            <div class="hero-container">
-                <div class="hero-content">
-                    <div class="badge-container">
-                        <span class="hero-badge">Hello, I'm Gabriel Chacón</span>
-                    </div>
-                    <h1 class="hero-title">
-                        Building the <span class="text-gradient">Backend</span> of Tomorrow
-                    </h1>
-                    <h2 class="hero-subtitle">
-                        Systems Engineering Student <span class="divider">|</span> Project Manager &amp; Backend Lead
-                    </h2>
-                    <p class="hero-tagline">
-                        Designing scalable software, backend systems, database modeling, and AI-powered solutions.
-                    </p>
+    <main id="content">
+        <!-- ============================================================ Hero -->
+        <section class="band hero" id="top">
+            <div class="hero__grid" aria-hidden="true"></div>
 
-                    <!-- Call To Action Buttons -->
-                    <div class="hero-ctas">
+            <div class="container hero__inner">
+                <div class="hero__copy">
+                    <p class="eyebrow"><span class="eyebrow__dot"></span>Systems Engineering · Instituto Tecnológico de Morelia</p>
+                    <h1 class="hero__title">Building the backend <em>of tomorrow.</em></h1>
+                    <p class="hero__role">Project Manager &amp; Backend Lead<span>/</span>Systems Engineering Student</p>
+                    <p class="hero__lead">
+                        Designing scalable software, backend systems, database modeling, and AI-powered solutions —
+                        with robust, secure code and architectures that grow with the businesses they serve.
+                    </p>
+                    <div class="btn-row hero__actions">
                         <a href="https://www.linkedin.com/in/gabriel-chac%C3%B3n-arellano-29ab29257/" target="_blank"
-                            rel="noopener noreferrer" class="btn btn-primary">
-                            <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor">
-                                <path
-                                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                            rel="noopener noreferrer" class="btn btn--primary">
+                            <svg class="icon icon--fill" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
                             </svg>
                             LinkedIn
                         </a>
-
                         <a href="https://github.com/GabrielChaconA" target="_blank" rel="noopener noreferrer"
-                            class="btn btn-outline">
-                            <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor">
-                                <path
-                                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                            class="btn btn--ghost">
+                            <svg class="icon icon--fill" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
                             </svg>
                             GitHub
                         </a>
-
-                        <a href="assets/cv/Gabriel_Chacon_Arellano_Resume.pdf" download="Gabriel_Chacon_Arellano_Resume.pdf" target="_blank" rel="noopener noreferrer"
-                            class="btn btn-outline" style="border-color: rgba(255,255,255,0.2);">
-                            <svg class="btn-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-                                <polyline points="7 10 12 15 17 10"></polyline>
-                                <line x1="12" y1="15" x2="12" y2="3"></line>
-                            </svg>
-                            Resume / CV
+                        <a href="assets/cv/Gabriel_Chacon_Arellano_Resume.pdf" download="Gabriel_Chacon_Arellano_Resume.pdf"
+                            class="btn btn--ghost">
+                            Resume / CV <span class="i i--download"></span>
                         </a>
                     </div>
+                    <p class="status-line hero__status">
+                        <span class="status-line__live">Open to collaboration</span>
+                        <span>Backend · Databases · AI</span>
+                    </p>
                 </div>
 
-                <div class="hero-image-wrapper">
-                    <div class="hero-image-glow"></div>
-                    <div class="hero-image-border">
-                        <img src="assets/images/gabo-profile.jpeg" alt="Gabriel Chacón" class="hero-image">
+                <figure class="portrait">
+                    <div class="portrait__photo">
+                        <img src="assets/images/gabriel-chacon.jpg" alt="Portrait of Gabriel Chacón" width="992"
+                            height="1240" fetchpriority="high">
                     </div>
-                </div>
+                    <figcaption class="portrait__caption">
+                        <strong>Gabriel Chacón Arellano</strong>
+                        <span>Morelia · MX</span>
+                    </figcaption>
+                </figure>
             </div>
 
-            <a href="#about" class="scroll-down" aria-label="Scroll Down">
-                <span class="mouse">
-                    <span class="wheel"></span>
-                </span>
-            </a>
+            <div class="container">
+                <dl class="hero__facts">
+                    <div><dt>Featured projects</dt><dd>05</dd></div>
+                    <div><dt>Active research</dt><dd>01</dd></div>
+                    <div><dt>Courses &amp; certifications</dt><dd>11</dd></div>
+                    <div><dt>Working languages</dt><dd>ES · EN · FR</dd></div>
+                </dl>
+            </div>
         </section>
 
-        <!-- About Me Section -->
-        <section class="about-section scroll-reveal" id="about">
-            <div class="section-container">
-                <div class="section-header">
-                    <span class="section-subtitle">Journey</span>
-                    <h2 class="section-title">About Me</h2>
-                    <div class="section-line"></div>
-                </div>
+        <!-- ======================================================= 01 About -->
+        <section class="band section" id="about">
+            <div class="container">
+                <header class="section-head" data-reveal>
+                    <p class="eyebrow"><span class="eyebrow__index">01</span>Profile</p>
+                    <div class="section-head__body">
+                        <h2 class="section-title">Engineering software that <em>grows with the business.</em></h2>
+                    </div>
+                </header>
 
-                <div class="about-grid">
-                    <div class="about-text">
-                        <p class="highlight-paragraph">
+                <div class="about" data-reveal>
+                    <div class="about__text">
+                        <p class="about__lead">
                             I'm <strong>Gabriel Chacón</strong>, a Systems Engineering student passionate about software
                             development, backend engineering, database systems, artificial intelligence, and software
                             architecture.
-                        </p>
-                        <p>
-                            Currently, I serve as <strong>Project
-                                Manager &amp; Backend Lead</strong>, where I coordinate software projects, design
-                            backend solutions, and help transform ideas into scalable applications.
                         </p>
                         <p>
                             I enjoy learning by building real-world projects, solving problems through technology, and
@@ -159,279 +154,444 @@
                             designing architectures that can grow with the businesses they serve.
                         </p>
                     </div>
+                    <aside class="about__brief">
+                        <p class="label">Current role</p>
+                        <h3>Project Manager &amp; Backend Lead</h3>
+                        <p>
+                            I coordinate software projects, design backend solutions, and help transform ideas into
+                            scalable applications.
+                        </p>
+                    </aside>
+                </div>
 
-                    <div class="about-features">
-                        <div class="feature-card">
-                            <div class="feature-icon font-code-icon">
-                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <polyline points="16 18 22 12 16 6"></polyline>
-                                    <polyline points="8 6 2 12 8 18"></polyline>
-                                </svg>
-                            </div>
-                            <h3>Backend Architecture</h3>
-                            <p>Designing robust backend services and REST APIs using Python and Java.</p>
+                <div class="cells" style="--cols: 3;">
+                    <article class="cell" data-reveal style="--reveal-i: 0;">
+                        <div class="cell__head">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                            <span class="cell__index">01</span>
                         </div>
-                        <div class="feature-card">
-                            <div class="feature-icon font-db-icon">
-                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
-                                    <path d="M3 5V19A9 3 0 0 0 21 19V5"></path>
-                                    <path d="M3 12A9 3 0 0 0 21 12"></path>
-                                </svg>
-                            </div>
-                            <h3>Database Modeling</h3>
-                            <p>Proficient in SQL and NoSQL design, indexing, and query optimization.</p>
+                        <h3>Backend Architecture</h3>
+                        <p>Designing robust backend services and REST APIs using Python and Java.</p>
+                    </article>
+                    <article class="cell" data-reveal style="--reveal-i: 1;">
+                        <div class="cell__head">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5V19A9 3 0 0 0 21 19V5"></path><path d="M3 12A9 3 0 0 0 21 12"></path></svg>
+                            <span class="cell__index">02</span>
                         </div>
-                        <div class="feature-card">
-                            <div class="feature-icon font-brain-icon">
-                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path
-                                        d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96-.44 2.5 2.5 0 0 1 0-3.12 3 3 0 0 1 0-4.88 2.5 2.5 0 0 1 0-3.12A2.5 2.5 0 0 1 9.5 2z">
-                                    </path>
-                                    <path
-                                        d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96-.44 2.5 2.5 0 0 0 0-3.12 3 3 0 0 0 0-4.88 2.5 2.5 0 0 0 0-3.12A2.5 2.5 0 0 0 14.5 2z">
-                                    </path>
-                                </svg>
-                            </div>
-                            <h3>Artificial Intelligence</h3>
-                            <p>Exploring machine learning, deep learning models, and computer vision.</p>
+                        <h3>Database Modeling</h3>
+                        <p>Proficient in SQL and NoSQL design, indexing, and query optimization.</p>
+                    </article>
+                    <article class="cell" data-reveal style="--reveal-i: 2;">
+                        <div class="cell__head">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96-.44 2.5 2.5 0 0 1 0-3.12 3 3 0 0 1 0-4.88 2.5 2.5 0 0 1 0-3.12A2.5 2.5 0 0 1 9.5 2z"></path><path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96-.44 2.5 2.5 0 0 0 0-3.12 3 3 0 0 0 0-4.88 2.5 2.5 0 0 0 0-3.12A2.5 2.5 0 0 0 14.5 2z"></path></svg>
+                            <span class="cell__index">03</span>
                         </div>
+                        <h3>Artificial Intelligence</h3>
+                        <p>Exploring machine learning, deep learning models, and computer vision.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====================================================== 02 Skills -->
+        <section class="band band--raised section" id="skills">
+            <div class="container">
+                <header class="section-head" data-reveal>
+                    <p class="eyebrow"><span class="eyebrow__index">02</span>Capabilities</p>
+                    <div class="section-head__body">
+                        <h2 class="section-title">A technical stack built for <em>reliable backends.</em></h2>
+                    </div>
+                </header>
+
+                <div class="stack" data-reveal>
+                    <div class="stack__group">
+                        <h3 class="stack__title"><span>A</span>Languages &amp; Databases</h3>
+                        <ul class="chips">
+                            <li class="chip">Python</li>
+                            <li class="chip">Java</li>
+                            <li class="chip">JavaScript</li>
+                            <li class="chip">HTML5</li>
+                            <li class="chip">CSS3</li>
+                            <li class="chip">PHP</li>
+                            <li class="chip">Laravel</li>
+                            <li class="chip">PostgreSQL</li>
+                            <li class="chip">MySQL</li>
+                            <li class="chip">MariaDB</li>
+                            <li class="chip">SQL Server</li>
+                            <li class="chip">MongoDB</li>
+                        </ul>
+                    </div>
+                    <div class="stack__group">
+                        <h3 class="stack__title"><span>B</span>Software Engineering</h3>
+                        <ul class="chips">
+                            <li class="chip">Backend Development</li>
+                            <li class="chip">REST APIs</li>
+                            <li class="chip">Object-Oriented Programming (OOP)</li>
+                            <li class="chip">Data Structures &amp; Algorithms</li>
+                            <li class="chip">CRUD Applications</li>
+                            <li class="chip">Database Design &amp; Modeling</li>
+                            <li class="chip">Software Engineering Fundamentals</li>
+                        </ul>
+                    </div>
+                    <div class="stack__group">
+                        <h3 class="stack__title"><span>C</span>AI, Tools &amp; Management</h3>
+                        <ul class="chips">
+                            <li class="chip">Machine Learning <span class="chip__flag">Learning</span></li>
+                            <li class="chip">Deep Learning <span class="chip__flag">Learning</span></li>
+                            <li class="chip">Computer Vision</li>
+                            <li class="chip">Git</li>
+                            <li class="chip">GitHub</li>
+                            <li class="chip">VS Code</li>
+                            <li class="chip">Docker</li>
+                            <li class="chip">Project Management</li>
+                            <li class="chip">Team Leadership</li>
+                            <li class="chip">Technical Documentation</li>
+                            <li class="chip">Problem Solving</li>
+                            <li class="chip">Analytical Thinking</li>
+                        </ul>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Technical Skills Section -->
-        <section class="skills-section scroll-reveal" id="skills">
-            <div class="section-container">
-                <div class="section-header">
-                    <span class="section-subtitle">Capabilities</span>
-                    <h2 class="section-title">Technical Skills</h2>
-                    <div class="section-line"></div>
+        <!-- ==================================================== 03 Projects & Research -->
+        <section class="band section section--reel" id="projects" data-work-tabs>
+            <div class="container">
+                <div class="work-tabs" role="tablist" aria-label="Projects and research" data-reveal>
+                    <button type="button" class="work-tab is-active" id="tab-projects" role="tab" aria-selected="true"
+                        aria-controls="panel-projects" data-work-tab="projects">
+                        <span>Projects</span>
+                        <span class="work-tab__badge">05</span>
+                    </button>
+                    <button type="button" class="work-tab" id="tab-research" role="tab" aria-selected="false"
+                        aria-controls="panel-research" data-work-tab="research">
+                        <span>Research</span>
+                        <span class="work-tab__badge work-tab__badge--live">Ongoing</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Panel 1: Projects -->
+            <div class="work-panel" id="panel-projects" role="tabpanel" aria-labelledby="tab-projects" data-work-panel="projects">
+                <div class="container">
+                    <header class="section-head" data-reveal>
+                        <p class="eyebrow"><span class="eyebrow__index">03</span>Selected work</p>
+                        <div class="section-head__body">
+                            <h2 class="section-title">Projects &amp; <em>case studies.</em></h2>
+                            <p class="lead">
+                                Production-grade systems where I led or owned the backend. Projects rotate every twenty
+                                seconds — hover to pause, or open a case study to browse every screen.
+                            </p>
+                        </div>
+                    </header>
                 </div>
 
-                <div class="skills-grid">
-                    <!-- Column 1: Languages & Databases -->
-                    <div class="skills-category-card">
-                        <h3 class="category-title">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                <polygon points="5 3 19 12 5 21 5 3"></polygon>
-                            </svg>
-                            Languages &amp; Databases
-                        </h3>
-                        <div class="skills-list">
-                            <div class="skill-tag">Python</div>
-                            <div class="skill-tag">Java</div>
-                            <div class="skill-tag">JavaScript</div>
-                            <div class="skill-tag">HTML5</div>
-                            <div class="skill-tag">CSS3</div>
-                            <div class="skill-tag">PHP</div>
-                            <div class="skill-tag">Laravel</div>
-                            <div class="skill-tag">PostgreSQL</div>
-                            <div class="skill-tag">MySQL</div>
-                            <div class="skill-tag">MariaDB</div>
-                            <div class="skill-tag">SQL Server</div>
-                            <div class="skill-tag">MongoDB</div>
-                        </div>
-                    </div>
+                <div class="reel" data-reel data-interval="20000" aria-roledescription="carousel" aria-label="Featured projects" data-reveal>
+                    <div class="reel__viewport">
+                        <div class="reel__track">
+                            <!-- 01 · SocDep HUB -->
+                            <article class="reel__slide" role="group" aria-roledescription="slide" aria-label="1 of 5: SocDep HUB" style="--media-pos: 62% 0%;">
+                                <div class="reel__media">
+                                    <img src="assets/respository%20images/Soc%20dep%20hub/Screenshot%202026-08-02%20013457.png" alt="SocDep HUB partner home and active tournaments" width="1900" height="948">
+                                </div>
+                                <div class="reel__content">
+                                    <p class="eyebrow"><span class="eyebrow__index">01</span>Sports club management</p>
+                                    <h3 class="reel__title">SocDep HUB</h3>
+                                    <p class="reel__desc">
+                                        Integral and advanced system for the operational and administrative management of a
+                                        modern sports club: reservations, classes, tournaments, childcare, and BI dashboards.
+                                    </p>
+                                    <dl class="reel__specs">
+                                        <div><dt>Role</dt><dd>Principal Backend Developer</dd></div>
+                                        <div><dt>Team</dt><dd>4 developers</dd></div>
+                                        <div><dt>Repository</dt><dd>Private</dd></div>
+                                    </dl>
+                                    <ul class="chips">
+                                        <li class="chip">Laravel 11.x</li>
+                                        <li class="chip">Vue 3.5</li>
+                                        <li class="chip">PostgreSQL</li>
+                                        <li class="chip">Redis</li>
+                                        <li class="chip">Docker</li>
+                                    </ul>
+                                    <div class="btn-row">
+                                        <a href="socdep-hub.html" class="btn btn--primary btn--sm">View case study <span class="i i--arrow-r"></span></a>
+                                    </div>
+                                </div>
+                            </article>
 
-                    <!-- Column 2: Software Engineering -->
-                    <div class="skills-category-card">
-                        <h3 class="category-title">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
-                                <line x1="8" y1="21" x2="16" y2="21"></line>
-                                <line x1="12" y1="17" x2="12" y2="21"></line>
-                            </svg>
-                            Software Engineering
-                        </h3>
-                        <div class="skills-list">
-                            <div class="skill-tag">Backend Development</div>
-                            <div class="skill-tag">REST APIs</div>
-                            <div class="skill-tag">Object-Oriented Programming (OOP)</div>
-                            <div class="skill-tag">Data Structures &amp; Algorithms</div>
-                            <div class="skill-tag">CRUD Applications</div>
-                            <div class="skill-tag">Database Design &amp; Modeling</div>
-                            <div class="skill-tag">Software Engineering Fundamentals</div>
-                        </div>
-                    </div>
+                            <!-- 02 · SmartBudget-IA -->
+                            <article class="reel__slide" role="group" aria-roledescription="slide" aria-label="2 of 5: SmartBudget-IA" style="--media-pos: 0% 0%;">
+                                <div class="reel__media">
+                                    <img src="assets/respository%20images/SmartBudget/inversiones.png" alt="SmartBudget-IA investments dashboard" width="1913" height="949" loading="lazy">
+                                </div>
+                                <div class="reel__content">
+                                    <p class="eyebrow"><span class="eyebrow__index">02</span>Personal finance intelligence</p>
+                                    <h3 class="reel__title">SmartBudget-IA</h3>
+                                    <p class="reel__desc">
+                                        Next-generation personal finance intelligence and capital consolidation platform.
+                                        Version 1.0 is fully functional; AI integration is planned for a later release.
+                                    </p>
+                                    <dl class="reel__specs">
+                                        <div><dt>Role</dt><dd>Solo full-stack developer</dd></div>
+                                        <div><dt>Status</dt><dd>v1.0 · AI planned</dd></div>
+                                        <div><dt>Repository</dt><dd>Public</dd></div>
+                                    </dl>
+                                    <ul class="chips">
+                                        <li class="chip">Vue 3</li>
+                                        <li class="chip">Laravel 11</li>
+                                        <li class="chip">TypeScript</li>
+                                        <li class="chip">Docker</li>
+                                    </ul>
+                                    <div class="btn-row">
+                                        <a href="smartbudget-ia.html" class="btn btn--primary btn--sm">View case study <span class="i i--arrow-r"></span></a>
+                                        <a href="https://github.com/GabrielChaconA/SmartBudget-AI" target="_blank" rel="noopener noreferrer" class="btn btn--ghost btn--sm">GitHub <span class="i i--arrow-ur"></span></a>
+                                    </div>
+                                </div>
+                            </article>
 
-                    <!-- Column 3: AI, Tools & Professional Skills -->
-                    <div class="skills-category-card">
-                        <h3 class="category-title">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                <path
-                                    d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z">
-                                </path>
-                            </svg>
-                            AI, Tools &amp; Management
-                        </h3>
-                        <div class="skills-list">
-                            <div class="skill-tag">Machine Learning <span class="badge-learning">Learning</span></div>
-                            <div class="skill-tag">Deep Learning <span class="badge-learning">Learning</span></div>
-                            <div class="skill-tag">Computer Vision</div>
-                            <div class="skill-tag">Git</div>
-                            <div class="skill-tag">GitHub</div>
-                            <div class="skill-tag">VS Code</div>
-                            <div class="skill-tag">Docker</div>
-                            <div class="skill-tag">Project Management</div>
-                            <div class="skill-tag">Team Leadership</div>
-                            <div class="skill-tag">Technical Documentation</div>
-                            <div class="skill-tag">Problem Solving</div>
-                            <div class="skill-tag">Analytical Thinking</div>
+                            <!-- 03 · SYS-GEST-CLINIC -->
+                            <article class="reel__slide" role="group" aria-roledescription="slide" aria-label="3 of 5: SYS-GEST-CLINIC">
+                                <div class="reel__media reel__media--phones">
+                                    <img src="assets/respository%20images/Gestion%20clinica/LOGIN.png" alt="SYS-GEST-CLINIC login screen" width="428" height="932" loading="lazy">
+                                    <img src="assets/respository%20images/Gestion%20clinica/HOME%20PAGE.png" alt="SYS-GEST-CLINIC main dashboard" width="430" height="930" loading="lazy">
+                                    <img src="assets/respository%20images/Gestion%20clinica/CALENDARIO.png" alt="SYS-GEST-CLINIC clinical calendar" width="429" height="930" loading="lazy">
+                                </div>
+                                <div class="reel__content">
+                                    <p class="eyebrow"><span class="eyebrow__index">03</span>Clinical management · production</p>
+                                    <h3 class="reel__title">SYS-GEST-CLINIC</h3>
+                                    <p class="reel__desc">
+                                        Digital solution to optimize schedule control, clinical records, and real-time
+                                        operational metrics for healthcare and rehabilitation clinics.
+                                    </p>
+                                    <dl class="reel__specs">
+                                        <div><dt>Role</dt><dd>Backend Developer &amp; Systems Architect</dd></div>
+                                        <div><dt>Team</dt><dd>2 developers</dd></div>
+                                        <div><dt>Deployment</dt><dd>Real client environment</dd></div>
+                                    </dl>
+                                    <ul class="chips">
+                                        <li class="chip">FastAPI</li>
+                                        <li class="chip">React</li>
+                                        <li class="chip">PostgreSQL</li>
+                                        <li class="chip">Docker</li>
+                                    </ul>
+                                    <div class="btn-row">
+                                        <a href="sys-gest-clinic.html" class="btn btn--primary btn--sm">View case study <span class="i i--arrow-r"></span></a>
+                                        <a href="https://github.com/IsraelRamirezMorales/SYS-GEST-CLINIC.git" target="_blank" rel="noopener noreferrer" class="btn btn--ghost btn--sm">GitHub <span class="i i--arrow-ur"></span></a>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <!-- 04 · DevKnowledge API -->
+                            <article class="reel__slide" role="group" aria-roledescription="slide" aria-label="4 of 5: DevKnowledge API" style="--media-fit: contain; --media-pos: 100% 50%; --media-bg: #05060d;">
+                                <div class="reel__media">
+                                    <img src="assets/respository%20images/DevKnowledge/logo.png" alt="DevKnowledge API logo" width="1774" height="887" loading="lazy">
+                                </div>
+                                <div class="reel__content">
+                                    <p class="eyebrow"><span class="eyebrow__index">04</span>Open-source REST API</p>
+                                    <h3 class="reel__title">DevKnowledge API</h3>
+                                    <p class="reel__desc">
+                                        Open-source REST API for structured programming knowledge. Built to be consumed by
+                                        educational platforms, developer tools, and bots.
+                                    </p>
+                                    <dl class="reel__specs">
+                                        <div><dt>Role</dt><dd>Author &amp; backend developer</dd></div>
+                                        <div><dt>Docs</dt><dd>Swagger / OpenAPI</dd></div>
+                                        <div><dt>Repository</dt><dd>Public</dd></div>
+                                    </dl>
+                                    <ul class="chips">
+                                        <li class="chip">PHP 8.4</li>
+                                        <li class="chip">Laravel 13</li>
+                                        <li class="chip">PostgreSQL 17</li>
+                                        <li class="chip">Octane</li>
+                                    </ul>
+                                    <div class="btn-row">
+                                        <a href="devknowledge-api.html" class="btn btn--primary btn--sm">View case study <span class="i i--arrow-r"></span></a>
+                                        <a href="https://github.com/GabrielChaconA/DevKnowledge-API" target="_blank" rel="noopener noreferrer" class="btn btn--ghost btn--sm">GitHub <span class="i i--arrow-ur"></span></a>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <!-- 05 · Marquest -->
+                            <article class="reel__slide" role="group" aria-roledescription="slide" aria-label="5 of 5: Marquest" style="--media-pos: 100% 0%;">
+                                <div class="reel__media">
+                                    <img src="Marquest/02-descubre.png" alt="Marquest interactive quiz discovery dashboard" width="1440" height="1412" loading="lazy">
+                                </div>
+                                <div class="reel__content">
+                                    <p class="eyebrow"><span class="eyebrow__index">05</span>Real-time quiz &amp; AI platform</p>
+                                    <h3 class="reel__title">Marquest</h3>
+                                    <p class="reel__desc">
+                                        Interactive real-time multiplayer quiz platform (Kahoot/Quizizz style) with live
+                                        PIN/QR rooms, WebSocket synchronization, AI question generation from PDF/DOCX
+                                        documents, and detailed match analytics.
+                                    </p>
+                                    <dl class="reel__specs">
+                                        <div><dt>Core &amp; Real-time</dt><dd>Laravel 13 · Reverb</dd></div>
+                                        <div><dt>AI Parser</dt><dd>FastAPI · Gemini API</dd></div>
+                                        <div><dt>Frontend</dt><dd>React 19 · TypeScript</dd></div>
+                                    </dl>
+                                    <ul class="chips">
+                                        <li class="chip">Laravel 13</li>
+                                        <li class="chip">React 19</li>
+                                        <li class="chip">FastAPI</li>
+                                        <li class="chip">Reverb</li>
+                                        <li class="chip">PostgreSQL 15</li>
+                                        <li class="chip">Docker</li>
+                                    </ul>
+                                    <div class="btn-row">
+                                        <a href="marquest.html" class="btn btn--primary btn--sm">View case study <span class="i i--arrow-r"></span></a>
+                                    </div>
+                                </div>
+                            </article>
                         </div>
+                        <button type="button" class="reel__nav reel__nav--prev" data-reel-prev aria-label="Previous project">
+                            <span class="i i--chevron-l" aria-hidden="true"></span>
+                        </button>
+                        <button type="button" class="reel__nav reel__nav--next" data-reel-next aria-label="Next project">
+                            <span class="i i--chevron-r" aria-hidden="true"></span>
+                        </button>
                     </div>
+                </div>
+            </div>
+
+            <!-- Panel 2: AI Research -->
+            <div class="work-panel" id="panel-research" role="tabpanel" aria-labelledby="tab-research" data-work-panel="research" hidden>
+                <div class="container">
+                    <header class="section-head">
+                        <p class="eyebrow"><span class="eyebrow__index">03</span>Artificial intelligence research</p>
+                        <div class="section-head__body">
+                            <h2 class="section-title">Current <em>research.</em></h2>
+                            <p class="lead">
+                                Active academic research at Instituto Tecnológico de Morelia focused on multimodal
+                                biometric identification, long-term user memory, and safe LLM integration for social
+                                companion robots.
+                            </p>
+                        </div>
+                    </header>
+
+                    <article class="research-card">
+                        <div class="research-card__bar">
+                            <p class="status-line">
+                                <span class="status-line__live">Currently researching · Active protocol</span>
+                                <span>Taller de Investigación 1 · TecNM / ITM</span>
+                            </p>
+                            <span class="research-card__tag">2026 · In progress</span>
+                        </div>
+
+                        <div class="research-card__head">
+                            <div class="research-card__copy">
+                                <p class="eyebrow">Social Robotics · Multimodal AI · Human-Robot Interaction</p>
+                                <h3 class="research-card__title">Robot Amigo — Personalized Multimodal Interaction (<em>“Modo Amigo”</em>)</h3>
+                                <p>
+                                    Commercial companion robots generally treat every user uniformly: they cannot
+                                    reliably distinguish their owner from household members or unknown visitors, and
+                                    they lack persistent memory across conversations in noisy domestic environments.
+                                </p>
+                                <p>
+                                    <strong>Modo Amigo</strong> proposes an end-to-end multimodal interaction module in
+                                    Spanish that fuses deep facial embeddings (<strong>FaceNet / ArcFace</strong>) with
+                                    speaker verification (<strong>x-vectors / ECAPA-TDNN</strong>) and automatic speech
+                                    recognition (<strong>Whisper / Vosk</strong>). The verified identity feeds a
+                                    role-conditioned <strong>LLM</strong> backed by <strong>RAG</strong> long-term
+                                    owner memory and code-enforced <strong>RBAC</strong> tool permissions to prevent
+                                    unauthorized execution and prompt injection.
+                                </p>
+                            </div>
+
+                            <aside class="research-card__meta">
+                                <dl class="specs">
+                                    <div><dt>Status</dt><dd>Active research (2026)</dd></div>
+                                    <div><dt>Institution</dt><dd>Instituto Tecnológico de Morelia</dd></div>
+                                    <div><dt>Advisor</dt><dd>Prof. José Omar Hernández Esquivel</dd></div>
+                                    <div><dt>Co-author</dt><dd>Israel Ramírez Morales</dd></div>
+                                </dl>
+                                <ul class="chips">
+                                    <li class="chip">FaceNet / ArcFace</li>
+                                    <li class="chip">ECAPA-TDNN</li>
+                                    <li class="chip">Whisper / Vosk</li>
+                                    <li class="chip">LLMs &amp; VLMs</li>
+                                    <li class="chip">RAG Memory</li>
+                                    <li class="chip">ROS 2</li>
+                                    <li class="chip">RBAC</li>
+                                    <li class="chip">Edge AI</li>
+                                </ul>
+                            </aside>
+                        </div>
+
+                        <!-- Conceptual architecture pipeline (from Figure 1 of protocol) -->
+                        <div class="research-flow">
+                            <p class="label research-flow__label">Proposed Architecture Pipeline · Modo Amigo</p>
+                            <div class="research-flow__steps">
+                                <div class="research-step">
+                                    <span class="research-step__num">01</span>
+                                    <h4>Multimodal Perception</h4>
+                                    <p>Camera face detection &amp; alignment (FaceNet/ArcFace embeddings) paired with VAD, wake word, Spanish ASR (Whisper/Vosk), and voice embeddings (x-vector / ECAPA-TDNN).</p>
+                                </div>
+                                <div class="research-step">
+                                    <span class="research-step__num">02</span>
+                                    <h4>Score Fusion &amp; RBAC</h4>
+                                    <p>Weighted score-level biometric fusion (S = w<sub>f</sub>s<sub>face</sub> + w<sub>v</sub>s<sub>voice</sub>) classifying <strong>Owner</strong>, <strong>Registered Member</strong>, or <strong>Unknown</strong> before invoking the LLM.</p>
+                                </div>
+                                <div class="research-step">
+                                    <span class="research-step__num">03</span>
+                                    <h4>Memory &amp; LLM Reasoning</h4>
+                                    <p>Role-conditioned system prompt, dynamic owner profile with RAG long-term memory (explicit, implicit &amp; session summaries), and VLM visual scene context.</p>
+                                </div>
+                                <div class="research-step">
+                                    <span class="research-step__num">04</span>
+                                    <h4>Safe Actions &amp; Speech</h4>
+                                    <p>Code-validated tool execution over a hybrid edge/cloud ROS 2 architecture and low-latency neural Text-to-Speech response (VITS / Tacotron 2).</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="research-grid">
+                            <div class="research-box">
+                                <h4>Research Objectives &amp; Privacy</h4>
+                                <ul class="bullet-list">
+                                    <li>Define functional and edge/cloud hardware requirements for multimodal enrollment, recognition, and preference learning.</li>
+                                    <li>Enforce a 3-tier RBAC access policy (Owner, Registered Member, Unknown) validated in code rather than solely by prompt instructions.</li>
+                                    <li>Systematize combined face + voice enrollment and continuous authentication flows resilient to lighting and ambient noise.</li>
+                                    <li>Evaluate preference memory mechanisms (explicit, implicit, and LLM session summaries) and comply with Mexico's <strong>LFPDPPP (2025)</strong> by storing embeddings locally with explicit consent.</li>
+                                </ul>
+                            </div>
+
+                            <div class="research-box">
+                                <h4>Evaluation Protocol (ISO/IEC 19795-1)</h4>
+                                <dl class="specs">
+                                    <div><dt>FAR / FMR</dt><dd>False Acceptance Rate — unknown user misclassified as owner</dd></div>
+                                    <div><dt>FRR / FNMR</dt><dd>False Rejection Rate — legitimate owner rejected under noise</dd></div>
+                                    <div><dt>EER</dt><dd>Equal Error Rate — threshold calibration across lighting &amp; distance</dd></div>
+                                    <div><dt>WER</dt><dd>Word Error Rate — Spanish ASR accuracy in real domestic conditions</dd></div>
+                                    <div><dt>Latency</dt><dd>End-to-end conversational turnaround from speech end to TTS start</dd></div>
+                                </dl>
+                            </div>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
 
-        <!-- Interactive Projects & Repositories Tabs -->
-        <section class="portfolio-tabs-section scroll-reveal" id="portfolio-tabs">
-            <div class="section-container">
-                <div class="section-header">
-                    <span class="section-subtitle">Portfolio</span>
-                    <h2 class="section-title">Projects &amp; Code</h2>
-                    <div class="section-line"></div>
-                </div>
+        <!-- ================================================== 04 Experience -->
+        <section class="band section" id="experience">
+            <div class="container">
+                <header class="section-head" data-reveal>
+                    <p class="eyebrow"><span class="eyebrow__index">04</span>Background</p>
+                    <div class="section-head__body">
+                        <h2 class="section-title">Experience &amp; <em>education.</em></h2>
+                    </div>
+                </header>
 
-                        <div class="project-grid">
-                            <!-- SocDep HUB Project Card -->
-                            <div class="project-card">
-                                <div class="project-card-image">
-                                    <img src="assets/respository images/Soc dep hub/logo.jpeg" alt="SocDep HUB Logo">
-                                    <div class="project-card-overlay">
-                                        <a href="socdep-hub.html" class="project-card-btn">View Details</a>
-                                    </div>
-                                </div>
-                                <div class="project-card-content">
-                                    <h3 class="project-card-title">SocDep HUB (Centro Deportivo)</h3>
-                                    <p class="project-card-desc">Integral and advanced system for the operational and administrative management of a modern sports club.</p>
-                                    <div class="project-card-tags">
-                                        <span class="tag">Vue 3.5</span>
-                                        <span class="tag">Laravel 11.x</span>
-                                        <span class="tag">PostgreSQL</span>
-                                        <span class="tag">Redis</span>
-                                    </div>
-                                    <div class="project-card-footer">
-
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- DevKnowledge API Project Card -->
-                            <div class="project-card">
-                                <div class="project-card-image">
-                                    <img src="assets/respository images/DevKnowledge/logo.png" alt="DevKnowledge API Logo">
-                                    <div class="project-card-overlay">
-                                        <a href="devknowledge-api.html" class="project-card-btn">View Details</a>
-                                    </div>
-                                </div>
-                                <div class="project-card-content">
-                                    <h3 class="project-card-title">DevKnowledge API</h3>
-                                    <p class="project-card-desc">Open-source REST API for structured programming knowledge. Built to be consumed by educational platforms, tools, and bots.</p>
-                                    <div class="project-card-tags">
-                                        <span class="tag">PHP 8.4</span>
-                                        <span class="tag">Laravel 13</span>
-                                        <span class="tag">PostgreSQL 17</span>
-                                        <span class="tag">Octane</span>
-                                    </div>
-                                    <div class="project-card-footer">
-
-                                        <a href="https://github.com/GabrielChaconA/DevKnowledge-API" target="_blank" rel="noopener noreferrer" class="project-github-link" title="View on GitHub">
-                                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                                                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
-                                            </svg>
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- SmartBudget-IA Project Card -->
-                            <div class="project-card">
-                                <div class="project-card-image">
-                                    <img src="assets/respository images/SmartBudget/smartbudget-logo.png" alt="SmartBudget-IA Logo">
-                                    <div class="project-card-overlay">
-                                        <a href="smartbudget-ia.html" class="project-card-btn">View Details</a>
-                                    </div>
-                                </div>
-                                <div class="project-card-content">
-                                    <h3 class="project-card-title">SmartBudget-IA</h3>
-                                    <p class="project-card-desc">Next-generation personal finance intelligence and capital consolidation platform (v1.0 functional without AI).</p>
-                                    <div class="project-card-tags">
-                                        <span class="tag">Vue 3</span>
-                                        <span class="tag">Laravel 11</span>
-                                        <span class="tag">Docker</span>
-                                        <span class="tag">Finance</span>
-                                    </div>
-                                    <div class="project-card-footer">
-
-                                        <a href="https://github.com/GabrielChaconA/SmartBudget-AI" target="_blank" rel="noopener noreferrer" class="project-github-link" title="View on GitHub">
-                                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                                                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
-                                            </svg>
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- SYS-GEST-CLINIC Project Card -->
-                            <div class="project-card">
-                                <div class="project-card-image">
-                                    <img src="assets/respository images/Gestion clinica/logoSysGesCli.jpg" alt="SYS-GEST-CLINIC Logo">
-                                    <div class="project-card-overlay">
-                                        <a href="sys-gest-clinic.html" class="project-card-btn">View Details</a>
-                                    </div>
-                                </div>
-                                <div class="project-card-content">
-                                    <h3 class="project-card-title">SYS-GEST-CLINIC</h3>
-                                    <p class="project-card-desc">A premium digital solution to optimize schedule control, clinical records, and real-time operational metrics for healthcare and rehabilitation clinics.</p>
-                                    <div class="project-card-tags">
-                                        <span class="tag">React</span>
-                                        <span class="tag">FastAPI</span>
-                                        <span class="tag">PostgreSQL</span>
-                                        <span class="tag">Docker</span>
-                                    </div>
-                                    <div class="project-card-footer">
-
-                                        <a href="https://github.com/IsraelRamirezMorales/SYS-GEST-CLINIC.git" target="_blank" rel="noopener noreferrer" class="project-github-link" title="View on GitHub">
-                                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                                                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
-                                            </svg>
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-            </div>
-        </section>
-
-        <!-- Current Roles Section -->
-        <section class="roles-section scroll-reveal" id="roles">
-            <div class="section-container">
-                <div class="section-header">
-                    <span class="section-subtitle">Background</span>
-                    <h2 class="section-title">Experience &amp; Education</h2>
-                    <div class="section-line"></div>
-                </div>
-
-                <div class="roles-grid">
-                    <!-- Role: Project Manager -->
-                    <div class="role-card">
-                        <div class="role-logo-wrapper">
-                            <img src="assets/images/iee-logo.jpg" alt="IEE" class="role-logo">
-                        </div>
-                        <div class="role-content">
-                            <span class="role-duration">Present</span>
-                            <h3 class="role-title">Project Manager</h3>
-                            <h4 class="role-company">IEE</h4>
-                            <p class="role-description">
+                <div class="timeline">
+                    <article class="entry" data-reveal>
+                        <div class="entry__logo"><img src="assets/images/iee-logo.jpg" alt="IEE logo"></div>
+                        <div class="entry__body">
+                            <p class="entry__org">IEE</p>
+                            <h3>Project Manager</h3>
+                            <p>
                                 Coordinating engineering initiatives and connecting systems engineering students with
                                 real-world development opportunities.
                             </p>
-                            <ul class="role-bullets">
+                            <ul class="entry__list">
                                 <li>Identifying talent within the Computer Systems Engineering community</li>
                                 <li>Connecting students with projects and development opportunities</li>
                                 <li>Evaluating project proposals and their viability</li>
@@ -439,300 +599,238 @@
                                 <li>Promoting innovation and collaboration among students</li>
                             </ul>
                         </div>
-                    </div>
+                        <dl class="entry__meta">
+                            <dt class="label">Period</dt>
+                            <dd>Present</dd>
+                        </dl>
+                    </article>
 
-                    <!-- Role: Student at Tec -->
-                    <div class="role-card">
-                        <div class="role-logo-wrapper">
-                            <img src="assets/images/tec-logo.png" alt="Tecnológico de Morelia" class="role-logo">
-                        </div>
-                        <div class="role-content">
-                            <span class="role-duration">Cumulative GPA: 91/100</span>
-                            <h3 class="role-title">Systems Engineering</h3>
-                            <h4 class="role-company">Instituto Tecnológico de Morelia</h4>
-                            <p class="role-description">
-                                Maintaining an outstanding cumulative average GPA of 91/100. Focused on advanced software engineering principles,
-                                database theory, and artificial intelligence.
+                    <article class="entry" data-reveal>
+                        <div class="entry__logo"><img src="assets/images/tec-logo.png" alt="Instituto Tecnológico de Morelia logo"></div>
+                        <div class="entry__body">
+                            <p class="entry__org">Instituto Tecnológico de Morelia</p>
+                            <h3>Systems Engineering</h3>
+                            <p>
+                                Focused on advanced software engineering principles, database theory, backend systems,
+                                and artificial intelligence.
                             </p>
-                            <div class="education-details">
-                                <span class="tag">Object-Oriented Programming</span>
-                                <span class="tag">Data Structures</span>
-                                <span class="tag">Database Systems</span>
-                            </div>
+                            <ul class="chips">
+                                <li class="chip">Object-Oriented Programming</li>
+                                <li class="chip">Data Structures</li>
+                                <li class="chip">Database Systems</li>
+                            </ul>
                         </div>
-                    </div>
+                        <dl class="entry__meta">
+                            <dt class="label">Status</dt>
+                            <dd>In progress</dd>
+                        </dl>
+                    </article>
 
-                    <!-- Role: UMSNH English -->
-                    <div class="role-card">
-                        <div class="role-logo-wrapper">
-                            <img src="assets/images/michoacana-logo.png" alt="Universidad Michoacana de San Nicolás de Hidalgo" class="role-logo logo-umsnh">
-                        </div>
-                        <div class="role-content">
-                            <span class="role-duration">9th Semester • In Progress</span>
-                            <h3 class="role-title">English Language Training Program (9 Semesters)</h3>
-                            <h4 class="role-company">Universidad Michoacana de San Nicolás de Hidalgo (UMSNH)</h4>
-                            <p class="role-description">
+                    <article class="entry" data-reveal>
+                        <div class="entry__logo"><img src="assets/images/michoacana-logo.png" alt="Universidad Michoacana de San Nicolás de Hidalgo logo"></div>
+                        <div class="entry__body">
+                            <p class="entry__org">Universidad Michoacana de San Nicolás de Hidalgo (UMSNH)</p>
+                            <h3>English Language Training Program</h3>
+                            <p>
                                 Comprehensive training in listening comprehension, speaking, reading, and academic writing.
                             </p>
-                            <ul class="role-bullets">
+                            <ul class="entry__list">
                                 <li>Development of competencies for technical communication and documentation in English.</li>
                             </ul>
                         </div>
+                        <dl class="entry__meta">
+                            <dt class="label">Status</dt>
+                            <dd>In progress</dd>
+                        </dl>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================== 05 Education -->
+        <section class="band band--raised section" id="education">
+            <div class="container">
+                <header class="section-head" data-reveal>
+                    <p class="eyebrow"><span class="eyebrow__index">05</span>Education &amp; training</p>
+                    <div class="section-head__body">
+                        <h2 class="section-title">Courses &amp; <em>certifications.</em></h2>
+                    </div>
+                </header>
+
+                <div class="ledger-grid">
+                    <div class="ledger" data-reveal>
+                        <div class="ledger__head">
+                            <h3 class="ledger__title">Technical Mastery</h3>
+                            <span class="label">Udemy</span>
+                        </div>
+                        <ol class="ledger__list">
+                            <li><span class="ledger__num">01</span><div><span class="ledger__name">Universidad Java – De Cero a Experto</span><span class="ledger__meta">+155 hrs of backend development &amp; Java standards</span></div></li>
+                            <li><span class="ledger__num">02</span><div><span class="ledger__name">Python: Estructuras de Datos y Algoritmos MASTERCLASS</span><span class="ledger__meta">Algorithmic complexity, optimizations &amp; structures</span></div></li>
+                            <li><span class="ledger__num">03</span><div><span class="ledger__name">Bases de Datos SQL y NoSQL con MySQL y MongoDB</span><span class="ledger__meta">Practical database administration, design &amp; query tuning</span></div></li>
+                            <li><span class="ledger__num">04</span><div><span class="ledger__name">Inteligencia Artificial y Deep Learning desde Cero en Python</span><span class="ledger__meta">Neural networks, backpropagation, and machine learning models</span></div></li>
+                            <li><span class="ledger__num">05</span><div><span class="ledger__name">Machine Learning, Data Science &amp; AI Engineering with Python</span><span class="ledger__meta">Predictive models, evaluation, data exploration</span></div></li>
+                            <li><span class="ledger__num">06</span><div><span class="ledger__name">Ingeniería de Software para Principiantes</span><span class="ledger__meta">Lifecycle models, architectures, testing patterns</span></div></li>
+                            <li><span class="ledger__num">07</span><div><span class="ledger__name">Blender 3D para Principiantes: Guía de Modelado</span><span class="ledger__meta">Texturing, layouts, and three-dimensional modeling</span></div></li>
+                            <li><span class="ledger__num">08</span><div><span class="ledger__name">Cambridge C1 Exam Preparation Course (CAE)</span><span class="ledger__meta">Advanced proficiency in English writing, reading &amp; speaking</span></div></li>
+                        </ol>
+                    </div>
+
+                    <div class="ledger" data-reveal style="--reveal-i: 1;">
+                        <div class="ledger__head">
+                            <h3 class="ledger__title">Languages &amp; Management</h3>
+                            <span class="label">Instituto Gestalt</span>
+                        </div>
+                        <ol class="ledger__list">
+                            <li><span class="ledger__num">01</span><div><span class="ledger__name">Certificate of Proficiency in English (RWCT)</span><span class="ledger__meta">Professional reading, writing, critical thinking and analysis</span></div></li>
+                            <li><span class="ledger__num">02</span><div><span class="ledger__name">French B1 Certification</span><span class="ledger__meta">Intermediate conversation, listening, grammar</span></div></li>
+                            <li><span class="ledger__num">03</span><div><span class="ledger__name">Formación para el Trabajo en Administración</span><span class="ledger__meta">Administration with business orientation, finance foundations</span></div></li>
+                        </ol>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Courses & Certifications Section -->
-        <section class="certifications-section scroll-reveal" id="education">
-            <div class="section-container">
-                <div class="section-header">
-                    <span class="section-subtitle">Education &amp; Training</span>
-                    <h2 class="section-title">Courses &amp; Certifications</h2>
-                    <div class="section-line"></div>
-                </div>
-
-                <div class="certifications-grid">
-                    <!-- Udemy Card -->
-                    <div class="cert-category-card">
-                        <div class="cert-provider">
-                            <span class="provider-badge udem">Udemy</span>
-                        </div>
-                        <h3 class="cert-category-title">Technical Mastery</h3>
-                        <ul class="cert-list">
-                            <li>
-                                <div class="cert-item-dot"></div>
-                                <div class="cert-item-details">
-                                    <span class="cert-item-name">Universidad Java – De Cero a Experto</span>
-                                    <span class="cert-item-meta">+155 hrs of backend development &amp; Java
-                                        standards</span>
-                                </div>
-                            </li>
-                            <li>
-                                <div class="cert-item-dot"></div>
-                                <div class="cert-item-details">
-                                    <span class="cert-item-name">Python: Estructuras de Datos y Algoritmos
-                                        MASTERCLASS</span>
-                                    <span class="cert-item-meta">Algorithmic complexity, optimizations &amp;
-                                        structures</span>
-                                </div>
-                            </li>
-                            <li>
-                                <div class="cert-item-dot"></div>
-                                <div class="cert-item-details">
-                                    <span class="cert-item-name">Bases de Datos SQL y NoSQL con MySQL y MongoDB</span>
-                                    <span class="cert-item-meta">Practical database administration, design &amp; query
-                                        tuning</span>
-                                </div>
-                            </li>
-                            <li>
-                                <div class="cert-item-dot"></div>
-                                <div class="cert-item-details">
-                                    <span class="cert-item-name">Inteligencia Artificial y Deep Learning desde Cero en
-                                        Python</span>
-                                    <span class="cert-item-meta">Neural networks, backpropagation, and machine learning
-                                        models</span>
-                                </div>
-                            </li>
-                            <li>
-                                <div class="cert-item-dot"></div>
-                                <div class="cert-item-details">
-                                    <span class="cert-item-name">Machine Learning, Data Science &amp; AI Engineering
-                                        with Python</span>
-                                    <span class="cert-item-meta">Predictive models, evaluation, data exploration</span>
-                                </div>
-                            </li>
-                            <li>
-                                <div class="cert-item-dot"></div>
-                                <div class="cert-item-details">
-                                    <span class="cert-item-name">Ingeniería de Software para Principiantes</span>
-                                    <span class="cert-item-meta">Lifecycle models, architectures, testing
-                                        patterns</span>
-                                </div>
-                            </li>
-                            <li>
-                                <div class="cert-item-dot"></div>
-                                <div class="cert-item-details">
-                                    <span class="cert-item-name">Blender 3D para Principiantes: Guía de Modelado</span>
-                                    <span class="cert-item-meta">Texturing, layouts, and three-dimensional
-                                        modeling</span>
-                                </div>
-                            </li>
-                            <li>
-                                <div class="cert-item-dot"></div>
-                                <div class="cert-item-details">
-                                    <span class="cert-item-name">Cambridge C1 Exam Preparation Course (CAE)</span>
-                                    <span class="cert-item-meta">Advanced proficiency in English writing, reading &amp;
-                                        speaking</span>
-                                </div>
-                            </li>
-                        </ul>
+        <!-- ======================================================= 06 Focus -->
+        <section class="band section" id="focus">
+            <div class="container">
+                <header class="section-head" data-reveal>
+                    <p class="eyebrow"><span class="eyebrow__index">06</span>Road ahead</p>
+                    <div class="section-head__body">
+                        <h2 class="section-title">Current <em>focus.</em></h2>
                     </div>
+                </header>
 
-                    <!-- Gestalt & Languages Card -->
-                    <div class="cert-category-card">
-                        <div class="cert-provider">
-                            <span class="provider-badge gest">Instituto Gestalt</span>
-                        </div>
-                        <h3 class="cert-category-title">Languages &amp; Management</h3>
-                        <ul class="cert-list">
-                            <li>
-                                <div class="cert-item-dot-special"></div>
-                                <div class="cert-item-details">
-                                    <span class="cert-item-name">Certificate of Proficiency in English (RWCT)</span>
-                                    <span class="cert-item-meta">Professional reading, writing, critical thinking and
-                                        analysis</span>
-                                </div>
-                            </li>
-                            <li>
-                                <div class="cert-item-dot-special"></div>
-                                <div class="cert-item-details">
-                                    <span class="cert-item-name">French B1 Certification</span>
-                                    <span class="cert-item-meta">Intermediate conversation, listening, grammar</span>
-                                </div>
-                            </li>
-                            <li>
-                                <div class="cert-item-dot-special"></div>
-                                <div class="cert-item-details">
-                                    <span class="cert-item-name">Formación para el Trabajo en Administración</span>
-                                    <span class="cert-item-meta">Administration with Business Orientation, finance
-                                        foundations</span>
-                                </div>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Current Focus Section -->
-        <section class="focus-section scroll-reveal" id="focus">
-            <div class="section-container">
-                <div class="section-header">
-                    <span class="section-subtitle">Road ahead</span>
-                    <h2 class="section-title">Current Focus</h2>
-                    <div class="section-line"></div>
-                </div>
-
-                <div class="focus-container">
-                    <div class="focus-card">
-                        <span class="focus-number">01</span>
-                        <h4>Backend &amp; Scalability</h4>
+                <div class="cells" style="--cols: 4; margin-top: 0;">
+                    <article class="cell" data-reveal style="--reveal-i: 0;">
+                        <div class="cell__head"><span class="cell__index">01</span></div>
+                        <h3>Backend &amp; Scalability</h3>
                         <p>Optimizing server latency, multi-threading, and distributed message queues.</p>
-                    </div>
-                    <div class="focus-card">
-                        <span class="focus-number">02</span>
-                        <h4>Database Engineering</h4>
+                    </article>
+                    <article class="cell" data-reveal style="--reveal-i: 1;">
+                        <div class="cell__head"><span class="cell__index">02</span></div>
+                        <h3>Database Engineering</h3>
                         <p>Mastering complex index strategies, sharding, and database replication patterns.</p>
-                    </div>
-                    <div class="focus-card">
-                        <span class="focus-number">03</span>
-                        <h4>Artificial Intelligence</h4>
-                        <p>Constructing computer vision algorithms and applying deep learning in real-world pipelines.
-                        </p>
-                    </div>
-                    <div class="focus-card">
-                        <span class="focus-number">04</span>
-                        <h4>Software Architecture</h4>
+                    </article>
+                    <article class="cell" data-reveal style="--reveal-i: 2;">
+                        <div class="cell__head"><span class="cell__index">03</span></div>
+                        <h3>Artificial Intelligence</h3>
+                        <p>Constructing computer vision algorithms and applying deep learning in real-world pipelines.</p>
+                    </article>
+                    <article class="cell" data-reveal style="--reveal-i: 3;">
+                        <div class="cell__head"><span class="cell__index">04</span></div>
+                        <h3>Software Architecture</h3>
                         <p>Exploring microservices architectures, cloud platforms, and infrastructure orchestration.</p>
-                    </div>
+                    </article>
                 </div>
             </div>
         </section>
 
-        <!-- Contact Section -->
-        <section class="contact-section scroll-reveal" id="contact">
-            <div class="section-container">
-                <div class="section-header">
-                    <span class="section-subtitle">Connect</span>
-                    <h2 class="section-title">Connect With Me</h2>
-                    <div class="section-line"></div>
-                </div>
+        <!-- ===================================================== 07 Contact -->
+        <section class="band section" id="contact">
+            <div class="container">
+                <header class="section-head" data-reveal>
+                    <p class="eyebrow"><span class="eyebrow__index">07</span>Contact</p>
+                    <div class="section-head__body">
+                        <h2 class="section-title">Let's start a project <em>together.</em></h2>
+                    </div>
+                </header>
 
-                <div class="contact-layout-centered">
-                    <div class="contact-intro-centered">
-                        <h3>Let's start a project together</h3>
-                        <p>Feel free to reach out if you're looking for a developer, want to collaborate on backend
-                            architectures, or just talk tech.</p>
+                <div class="contact">
+                    <div class="contact__intro" data-reveal>
+                        <p class="lead">
+                            Feel free to reach out if you're looking for a developer, want to collaborate on backend
+                            architectures, or just talk tech.
+                        </p>
+                        <p class="status-line"><span class="status-line__live">Open to collaboration</span></p>
                     </div>
 
-                    <div class="info-grid-centered">
-                        <a href="mailto:gabochack7@gmail.com" class="info-item">
-                            <div class="info-icon">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path
-                                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
-                                    </path>
-                                    <polyline points="22,6 12,13 2,6"></polyline>
-                                </svg>
-                            </div>
-                            <div class="info-text">
-                                <span class="info-label">Email</span>
-                                <span class="info-val">gabochack7@gmail.com</span>
-                            </div>
-                        </a>
-
-                        <a href="https://www.linkedin.com/in/gabriel-chac%C3%B3n-arellano-29ab29257/" target="_blank"
-                            rel="noopener noreferrer" class="info-item">
-                            <div class="info-icon">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path
-                                        d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
-                                    </path>
-                                    <rect x="2" y="9" width="4" height="12"></rect>
-                                    <circle cx="4" cy="4" r="2"></circle>
-                                </svg>
-                            </div>
-                            <div class="info-text">
-                                <span class="info-label">LinkedIn</span>
-                                <span class="info-val">Gabriel Chacón Arellano</span>
-                            </div>
-                        </a>
-
-                        <a href="https://github.com/GabrielChaconA" target="_blank"
-                            rel="noopener noreferrer" class="info-item">
-                            <div class="info-icon">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                                    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
-                                </svg>
-                            </div>
-                            <div class="info-text">
-                                <span class="info-label">GitHub</span>
-                                <span class="info-val">GabrielChaconA</span>
-                            </div>
-                        </a>
-
-
-                    </div>
+                    <ul class="channels" data-reveal style="--reveal-i: 1;">
+                        <li class="channel">
+                            <span class="label">Email</span>
+                            <a class="channel__value" href="mailto:gabochack7@gmail.com">gabochack7@gmail.com</a>
+                            <span class="channel__actions">
+                                <button type="button" class="icon-btn" data-copy="gabochack7@gmail.com" aria-label="Copy email address"><span class="i i--copy"></span></button>
+                                <a class="icon-btn" href="mailto:gabochack7@gmail.com" aria-label="Send an email"><span class="i i--arrow-ur"></span></a>
+                            </span>
+                        </li>
+                        <li class="channel">
+                            <span class="label">LinkedIn</span>
+                            <a class="channel__value" href="https://www.linkedin.com/in/gabriel-chac%C3%B3n-arellano-29ab29257/" target="_blank" rel="noopener noreferrer">Gabriel Chacón Arellano</a>
+                            <span class="channel__actions">
+                                <a class="icon-btn" href="https://www.linkedin.com/in/gabriel-chac%C3%B3n-arellano-29ab29257/" target="_blank" rel="noopener noreferrer" aria-label="Open LinkedIn profile"><span class="i i--arrow-ur"></span></a>
+                            </span>
+                        </li>
+                        <li class="channel">
+                            <span class="label">GitHub</span>
+                            <a class="channel__value" href="https://github.com/GabrielChaconA" target="_blank" rel="noopener noreferrer">GabrielChaconA</a>
+                            <span class="channel__actions">
+                                <a class="icon-btn" href="https://github.com/GabrielChaconA" target="_blank" rel="noopener noreferrer" aria-label="Open GitHub profile"><span class="i i--arrow-ur"></span></a>
+                            </span>
+                        </li>
+                        <li class="channel">
+                            <span class="label">Résumé</span>
+                            <a class="channel__value" href="assets/cv/Gabriel_Chacon_Arellano_Resume.pdf" download="Gabriel_Chacon_Arellano_Resume.pdf">Gabriel_Chacon_Arellano_Resume.pdf</a>
+                            <span class="channel__actions">
+                                <a class="icon-btn" href="assets/cv/Gabriel_Chacon_Arellano_Resume.pdf" download="Gabriel_Chacon_Arellano_Resume.pdf" aria-label="Download résumé"><span class="i i--download"></span></a>
+                            </span>
+                        </li>
+                    </ul>
                 </div>
             </div>
         </section>
     </main>
 
-    <!-- Footer Area -->
-    <footer class="main-footer">
-        <div class="footer-container">
-            <blockquote class="footer-quote">
-                "Learning by building, leading by example, and growing through technology."
-            </blockquote>
-
-            <div class="footer-bottom">
-                <p class="copyright">&copy; 2026 Gabriel Chacón. All rights reserved.</p>
-                <div class="footer-links">
-                    <a href="https://github.com/GabrielChaconA" target="_blank" rel="noopener noreferrer">GitHub</a>
-                    <a href="https://www.linkedin.com/in/gabriel-chac%C3%B3n-arellano-29ab29257/" target="_blank"
-                        rel="noopener noreferrer">LinkedIn</a>
+    <!-- ================================================================ Footer -->
+    <footer class="band site-footer">
+        <div class="container">
+            <div class="site-footer__grid">
+                <div class="site-footer__about">
+                    <a href="#top" class="brand">
+                        <span class="brand__name">Gabriel<span class="brand__dot">.</span>Chacón</span>
+                <span class="brand__tag">Systems · Backend · AI</span>
+                    </a>
+                    <blockquote class="site-footer__quote">
+                        “Learning by building, leading by example, and growing through technology.”
+                    </blockquote>
                 </div>
+                <nav aria-label="Sections">
+                    <p class="label site-footer__title">Sections</p>
+                    <ul class="site-footer__list">
+                        <li><a href="#about">Profile</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#experience">Experience</a></li>
+                        <li><a href="#education">Education</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+                <nav aria-label="Projects">
+                    <p class="label site-footer__title">Projects</p>
+                    <ul class="site-footer__list">
+                        <li><a href="socdep-hub.html">SocDep HUB</a></li>
+                        <li><a href="smartbudget-ia.html">SmartBudget-IA</a></li>
+                        <li><a href="sys-gest-clinic.html">SYS-GEST-CLINIC</a></li>
+                        <li><a href="devknowledge-api.html">DevKnowledge API</a></li>
+                        <li><a href="marquest.html">Marquest</a></li>
+                    </ul>
+                </nav>
+                <nav aria-label="Elsewhere">
+                    <p class="label site-footer__title">Elsewhere</p>
+                    <ul class="site-footer__list">
+                        <li><a href="https://github.com/GabrielChaconA" target="_blank" rel="noopener noreferrer">GitHub <span class="i i--arrow-ur"></span></a></li>
+                        <li><a href="https://www.linkedin.com/in/gabriel-chac%C3%B3n-arellano-29ab29257/" target="_blank" rel="noopener noreferrer">LinkedIn <span class="i i--arrow-ur"></span></a></li>
+                        <li><a href="assets/cv/Gabriel_Chacon_Arellano_Resume.pdf" download="Gabriel_Chacon_Arellano_Resume.pdf">Résumé <span class="i i--download"></span></a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="site-footer__meta">
+                <p>&copy; 2026 Gabriel Chacón. All rights reserved.</p>
+                <a href="#top">Back to top <span class="i i--arrow-u"></span></a>
             </div>
         </div>
     </footer>
 
-    <!-- Custom Script -->
-    <script src="assets/js/script.js"></script>
+    <script src="assets/js/script.js?v=8"></script>
 </body>
 
 </html>
-<!-- reload -->
-

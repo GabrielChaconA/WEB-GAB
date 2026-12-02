@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marquest | Gabriel Chacón Portfolio</title>
+
+    <meta name="description"
+        content="Project details of Marquest, an interactive real-time multiplayer quiz platform with AI question generation built with Laravel 13, Reverb, React 19, and FastAPI.">
+    <meta name="author" content="Gabriel Chacón">
+    <meta name="theme-color" content="#07090c">
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/styles.css?v=8">
+</head>
+
+<body>
+    <a class="skip-link" href="#content">Skip to content</a>
+
+    <header class="site-header is-solid" id="header">
+        <div class="container site-header__bar">
+            <a href="index.html" class="brand" aria-label="Gabriel Chacón — portfolio home">
+                <span class="brand__name">Gabriel<span class="brand__dot">.</span>Chacón</span>
+                <span class="brand__tag">Systems · Backend · AI</span>
+            </a>
+            <div class="site-header__actions">
+                <a href="index.html#projects" class="btn btn--ghost btn--sm btn--keep"><span class="i i--arrow-l"></span>All projects</a>
+            </div>
+        </div>
+    </header>
+
+    <main id="content">
+        <section class="band case-hero">
+            <div class="hero__grid" aria-hidden="true"></div>
+            <div class="container">
+                <nav class="breadcrumb label" aria-label="Breadcrumb">
+                    <a href="index.html">Portfolio</a><span aria-hidden="true">/</span>
+                    <a href="index.html#projects">Projects</a><span aria-hidden="true">/</span>
+                    <span aria-current="page">Marquest</span>
+                </nav>
+
+                <div class="case-hero__head">
+                    <div>
+                        <p class="eyebrow"><span class="eyebrow__index">Case 05</span>Real-time quiz &amp; AI platform</p>
+                        <h1 class="case-hero__title">Marquest</h1>
+                        <p class="lead case-hero__lead">An interactive real-time multiplayer quiz platform (Kahoot/Quizizz style) featuring live PIN &amp; QR lobbies, WebSocket game synchronization, AI-powered question generation from PDF/DOCX files, and detailed post-match analytics with Excel export.</p>
+                    </div>
+                    <div class="case-hero__side">
+                        <dl class="specs">
+                            <div><dt>Backend Core</dt><dd>Laravel 13 · FrankenPHP</dd></div>
+                            <div><dt>Real-time</dt><dd>Laravel Reverb · WebSockets</dd></div>
+                            <div><dt>AI Parser</dt><dd>FastAPI · Google Gemini</dd></div>
+                        </dl>
+                        <ul class="chips">
+                            <li class="chip">Laravel 13</li>
+                            <li class="chip">React 19</li>
+                            <li class="chip">TypeScript</li>
+                            <li class="chip">FastAPI</li>
+                            <li class="chip">PostgreSQL 15</li>
+                            <li class="chip">Redis</li>
+                            <li class="chip">Docker</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="case-gallery" data-reveal>
+                    <div class="carousel" data-carousel>
+                        <div class="frame">
+                            <div class="frame__bar">
+                                <div class="frame__dots" aria-hidden="true"><i></i><i></i><i></i></div>
+                                <span class="frame__url">marquest / live-quiz-platform</span>
+                                <span class="carousel__count" aria-live="polite"></span>
+                            </div>
+                            <div class="carousel__viewport">
+                                <ul class="carousel__track" aria-label="Marquest screenshots">
+                                    <li class="carousel__slide" data-caption="Discover community quizzes"><img src="Marquest/02-descubre.png" alt="Marquest — discover community quizzes" width="1440" height="1412"></li>
+                                    <li class="carousel__slide" data-caption="Host &amp; teacher login"><img src="Marquest/01-login.png" alt="Marquest — host and teacher login" width="1440" height="900" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Quiz preview before hosting"><img src="Marquest/03-vista-previa.png" alt="Marquest — quiz preview screen" width="1440" height="1105" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Personal quiz library"><img src="Marquest/04-biblioteca.png" alt="Marquest — personal quiz library" width="1440" height="900" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Interactive question editor"><img src="Marquest/05-editor.png" alt="Marquest — interactive question editor" width="1440" height="900" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Live waiting lobby with PIN &amp; QR code"><img src="Marquest/06-sala-espera.png" alt="Marquest — live waiting room with PIN and QR code" width="1440" height="900" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Live host question screen"><img src="Marquest/07-pregunta-anfitrion.png" alt="Marquest — live host question screen" width="1440" height="900" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Mobile player buzzer view"><img src="Marquest/08-jugador-celular.png" alt="Marquest — mobile player answer interface" width="780" height="1688" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Animated final podium"><img src="Marquest/09-podio.png" alt="Marquest — animated final podium" width="1440" height="900" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Match report, accuracy metrics &amp; Excel export"><img src="Marquest/10-informe-partida.png" alt="Marquest — match analytics report and Excel export" width="1440" height="1100" loading="lazy"></li>
+                                </ul>
+                                <button type="button" class="carousel__nav carousel__nav--prev" data-carousel-prev aria-label="Previous image"><span class="i i--arrow-l"></span></button>
+                                <button type="button" class="carousel__nav carousel__nav--next" data-carousel-next aria-label="Next image"><span class="i i--arrow-r"></span></button>
+                            </div>
+                        </div>
+                        <div class="carousel__footer">
+                            <p class="carousel__caption"></p>
+                            <div class="carousel__progress"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="band section">
+            <div class="container">
+                <div class="project-detail-grid">
+
+                    <!-- Left Column: Core Info & Architecture -->
+                    <div class="detail-main-column">
+                        <div>
+                            <!-- System Overview -->
+                            <div class="detail-section-card">
+                                <h3 class="detail-section-title">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"></path>
+                                        <line x1="4" y1="22" x2="4" y2="15"></line>
+                                    </svg>
+                                    System Overview
+                                </h3>
+                                <div class="detail-description">
+                                    <p>
+                                        <strong>Marquest</strong> is an interactive web platform for live classroom and multiplayer trivia sessions. Hosts can create and customize quizzes with rich media, automatically generate structured questions with AI from uploaded <code>.pdf</code> and <code>.docx</code> study material, launch live rooms joinable via 6-digit PIN or QR code, and review real-time participant telemetry and exportable reports.
+                                    </p>
+                                    <p>
+                                        The system combines a high-throughput <strong>Laravel 13 + FrankenPHP</strong> core API, a real-time WebSocket layer powered by <strong>Laravel Reverb</strong>, a modern <strong>React 19 + TypeScript</strong> frontend, and a dedicated <strong>Python FastAPI</strong> AI microservice powered by <strong>Google Gemini</strong>.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Core Capabilities -->
+                            <div class="detail-section-card">
+                                <h3 class="detail-section-title">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="3" y="3" width="7" height="7"></rect>
+                                        <rect x="14" y="3" width="7" height="7"></rect>
+                                        <rect x="14" y="14" width="7" height="7"></rect>
+                                        <rect x="3" y="14" width="7" height="7"></rect>
+                                    </svg>
+                                    Core Modules &amp; Capabilities
+                                </h3>
+                                <div class="detail-description">
+                                    <div class="modes-grid">
+                                        <div class="mode-card">
+                                            <h4>Real-Time Multiplayer Rooms</h4>
+                                            <p>Instant PIN and QR-code room joining powered by Laravel Reverb, Laravel Echo, and Pusher JS to synchronize lobbies, live timers, answer counts, and game states across hosts and mobile players.</p>
+                                        </div>
+                                        <div class="mode-card">
+                                            <h4>AI Document-to-Quiz Parser</h4>
+                                            <p>Dedicated Python FastAPI microservice using MarkItDown to extract content from PDF/DOCX files and Google Gemini (<code>google-genai</code>) to generate structured quizzes tailored by difficulty and audience.</p>
+                                        </div>
+                                        <div class="mode-card">
+                                            <h4>Interactive Quiz Editor</h4>
+                                            <p>Drag-and-drop slide ordering with <code>dnd-kit</code>, custom time limits, double-points toggles, media integration, draft/published lifecycle, and full quiz preview before hosting.</p>
+                                        </div>
+                                        <div class="mode-card">
+                                            <h4>Analytics &amp; Excel Reports</h4>
+                                            <p>Post-match leaderboard, group accuracy, average response time, question-level breakdowns with Recharts visualizations, and downloadable Excel spreadsheets via Laravel Excel.</p>
+                                        </div>
+                                        <div class="mode-card">
+                                            <h4>Auth, Roles &amp; Background Jobs</h4>
+                                            <p>Secure authentication with Laravel Sanctum &amp; Fortify, granular role/permission management via Spatie Permission, and Redis-backed queues and schedulers for asynchronous workloads.</p>
+                                        </div>
+                                        <div class="mode-card">
+                                            <h4>Automated Testing &amp; CI/CD</h4>
+                                            <p>Automated test suites with Pest v5 (PHP) and Pytest (Python), integrated into a GitLab CI/CD pipeline covering linting, unit/integration testing in Docker, and SSH continuous deployment.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Architecture Breakdown -->
+                            <div class="detail-section-card">
+                                <h3 class="detail-section-title">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="16 18 22 12 16 6"></polyline>
+                                        <polyline points="8 6 2 12 8 18"></polyline>
+                                    </svg>
+                                    Technical Architecture
+                                </h3>
+                                <div class="detail-description">
+                                    <ul class="bullet-list">
+                                        <li><strong>Backend Core &amp; API:</strong> Laravel 13 (PHP 8.3/8.4) running on FrankenPHP with Sanctum, Fortify, Spatie Permission, Laravel Excel, Queues/Scheduler, and Pest v5.</li>
+                                        <li><strong>Real-Time Engine:</strong> Laravel Reverb WebSocket server synced with Laravel Echo &amp; Pusher JS on the client for sub-second lobby, buzzer, and leaderboard updates.</li>
+                                        <li><strong>Frontend Ecosystem:</strong> React 19, TypeScript, Vite, and Tailwind CSS v4 (Inertia.js + Radix UI for the Laravel panel alongside an independent React SPA), using Zustand, TanStack React Query, Axios, dnd-kit, Recharts, and <code>qrcode.react</code>.</li>
+                                        <li><strong>AI Microservice:</strong> Python with FastAPI, Uvicorn, Pydantic, MarkItDown (<code>.pdf</code> / <code>.docx</code> extraction), and the Google Gemini API (<code>google-genai</code>).</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Sidebar -->
+                    <div class="detail-sidebar-column">
+                        <!-- Technologies -->
+                        <div class="detail-section-card">
+                            <h3 class="detail-section-title">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="16 18 22 12 16 6"></polyline>
+                                    <polyline points="8 6 2 12 8 18"></polyline>
+                                </svg>
+                                Technologies Used
+                            </h3>
+                            <div class="tag-list">
+                                <span class="tag">Laravel 13</span>
+                                <span class="tag">PHP 8.4</span>
+                                <span class="tag">FrankenPHP</span>
+                                <span class="tag">Laravel Reverb</span>
+                                <span class="tag">React 19</span>
+                                <span class="tag">TypeScript</span>
+                                <span class="tag">Tailwind CSS v4</span>
+                                <span class="tag">Inertia.js</span>
+                                <span class="tag">Radix UI</span>
+                                <span class="tag">Zustand</span>
+                                <span class="tag">TanStack Query</span>
+                                <span class="tag">FastAPI</span>
+                                <span class="tag">Google Gemini API</span>
+                                <span class="tag">MarkItDown</span>
+                                <span class="tag">PostgreSQL 15</span>
+                                <span class="tag">Redis</span>
+                                <span class="tag">Docker</span>
+                                <span class="tag">GitLab CI/CD</span>
+                                <span class="tag">Pest v5 / Pytest</span>
+                            </div>
+                        </div>
+
+                        <!-- Data & Cache -->
+                        <div class="detail-section-card">
+                            <h3 class="detail-section-title">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                                    <path d="M3 5V19A9 3 0 0 0 21 19V5"></path>
+                                    <path d="M3 12A9 3 0 0 0 21 12"></path>
+                                </svg>
+                                Data &amp; Real-Time State
+                            </h3>
+                            <div class="detail-description">
+                                <ul class="bullet-list">
+                                    <li><strong>PostgreSQL 15:</strong> Relational persistence for quizzes, rooms, players, and match history (Neon-compatible).</li>
+                                    <li><strong>Redis:</strong> High-speed caching, background job queues, and real-time pub/sub messaging for Reverb channels.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Infrastructure & DevOps -->
+                        <div class="detail-section-card">
+                            <h3 class="detail-section-title">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="4 17 10 11 4 5"></polyline>
+                                    <line x1="12" y1="19" x2="20" y2="19"></line>
+                                </svg>
+                                Infrastructure &amp; DevOps
+                            </h3>
+                            <div class="detail-description">
+                                <p>Full multi-service containerization with Docker &amp; Docker Compose alongside an automated GitLab CI/CD pipeline:</p>
+                                <ul class="bullet-list">
+                                    <li>Automated code linting and static checks</li>
+                                    <li>Unit &amp; feature test runs with Pest v5 and Pytest</li>
+                                    <li>Containerized integration tests via Docker</li>
+                                    <li>Continuous deployment over SSH</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="band site-footer site-footer--compact">
+        <div class="container">
+            <div class="site-footer__meta">
+                <p>&copy; 2026 Gabriel Chacón. All rights reserved.</p>
+                <div class="site-footer__meta-links">
+                    <a href="https://github.com/GabrielChaconA" target="_blank" rel="noopener noreferrer">GitHub <span class="i i--arrow-ur"></span></a>
+                    <a href="https://www.linkedin.com/in/gabriel-chac%C3%B3n-arellano-29ab29257/" target="_blank" rel="noopener noreferrer">LinkedIn <span class="i i--arrow-ur"></span></a>
+                    <a href="index.html">Portfolio</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js?v=8"></script>
+</body>
+
+</html>

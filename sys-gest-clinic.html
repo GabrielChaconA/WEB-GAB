@@ -6,260 +6,113 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SYS-GEST-CLINIC | Gabriel Chacón Portfolio</title>
 
-    <!-- Meta Description for SEO -->
     <meta name="description"
         content="Project details of SYS-GEST-CLINIC, a premium clinical appointment and patient record management system developed by Gabriel Chacón and Israel Ramírez.">
     <meta name="author" content="Gabriel Chacón">
+    <meta name="theme-color" content="#07090c">
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
 
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
         rel="stylesheet">
 
-    <!-- Custom Stylesheet -->
-    <link rel="stylesheet" href="assets/css/styles.css?v=2">
-
-    <!-- Custom Style Overrides for Mobile-First Screenshots -->
-    <style>
-        .gallery-container {
-            position: relative;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            padding: 20px 0;
-            width: 100%;
-        }
-        .gallery-main {
-            position: relative;
-            width: 320px;
-            max-width: 100%;
-            height: 650px;
-            background: transparent;
-            border-radius: 12px;
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
-            overflow: hidden;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-        .gallery-main img {
-            height: 100%;
-            width: 100%;
-            object-fit: cover;
-            transition: opacity 0.3s ease-in-out;
-        }
-        .gallery-nav {
-            position: absolute;
-            top: 50%;
-            transform: translateY(-50%);
-            background: rgba(255, 255, 255, 0.05);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            color: white;
-            font-size: 1.5rem;
-            width: 50px;
-            height: 50px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            cursor: pointer;
-            border-radius: 50%;
-            transition: all 0.3s;
-            z-index: 10;
-            backdrop-filter: blur(5px);
-        }
-        .gallery-nav:hover {
-            background: rgba(139, 92, 246, 0.3);
-            border-color: rgba(139, 92, 246, 0.5);
-            transform: translateY(-50%) scale(1.1);
-        }
-        .gallery-nav.prev {
-            left: calc(50% - 240px);
-        }
-        .gallery-nav.next {
-            right: calc(50% - 240px);
-        }
-        
-        /* Clickable zones over the image */
-        .image-click-zone {
-            position: absolute;
-            top: 0;
-            bottom: 0;
-            width: 50%;
-            z-index: 15;
-            cursor: pointer;
-        }
-        .image-click-zone.left { left: 0; }
-        .image-click-zone.right { right: 0; }
-
-        @media (max-width: 768px) {
-            .gallery-main {
-                width: 100%;
-                height: auto;
-                aspect-ratio: 320 / 650;
-                border-radius: 8px;
-            }
-            .gallery-nav.prev { left: 5px; }
-            .gallery-nav.next { right: 5px; }
-            
-            .mapping-table-container {
-                width: 100%;
-                max-width: 100%;
-                min-width: 0;
-            }
-            .mapping-table {
-                min-width: 450px;
-                font-size: 0.8rem;
-                table-layout: fixed;
-            }
-            .mapping-table td, .mapping-table th {
-                word-wrap: break-word;
-                overflow-wrap: break-word;
-            }
-            .mapping-table th, .mapping-table td {
-                padding: 10px 8px;
-            }
-            .mapping-highlight {
-                font-size: 0.75rem;
-                word-break: break-word;
-            }
-            .project-detail-ctas {
-                flex-direction: column;
-                align-items: stretch;
-            }
-            .project-detail-ctas .btn {
-                justify-content: center;
-                width: 100%;
-            }
-        }
-        
-        /* Centered layout for SYS-GEST-CLINIC */
-        .project-detail-grid.centered-layout {
-            grid-template-columns: 1fr;
-            max-width: 900px;
-            margin: 50px auto 0;
-        }
-        .centered-layout .detail-main-column, 
-        .centered-layout .detail-sidebar-column {
-            width: 100%;
-        }
-
-        /* Custom styles for the repository mapping table */
-        .mapping-table-container {
-            overflow-x: auto;
-            background: var(--bg-secondary);
-            border: 1px solid var(--color-glass-border);
-            border-radius: var(--border-radius-md);
-            margin-top: 20px;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
-        }
-        .mapping-table {
-            width: 100%;
-            border-collapse: collapse;
-            text-align: left;
-            font-size: 0.92rem;
-            color: var(--color-text-secondary);
-            min-width: 650px;
-        }
-        .mapping-table th, .mapping-table td {
-            padding: 14px 18px;
-            border-bottom: 1px solid var(--color-glass-border);
-        }
-        .mapping-table th {
-            background: rgba(255, 255, 255, 0.02);
-            color: var(--color-text-primary);
-            font-family: var(--font-title);
-            font-weight: 700;
-            font-size: 0.95rem;
-            letter-spacing: 0.5px;
-        }
-        .mapping-table tr:last-child td {
-            border-bottom: none;
-        }
-        .mapping-table tr:hover td {
-            background: rgba(255, 255, 255, 0.01);
-            color: var(--color-text-primary);
-        }
-        .mapping-highlight {
-            font-family: 'Consolas', monospace;
-            font-size: 0.85rem;
-            color: #c084fc; /* soft violet/pink for frontend */
-            background: rgba(139, 92, 246, 0.1);
-            padding: 2px 6px;
-            border-radius: 4px;
-            border: 1px solid rgba(139, 92, 246, 0.15);
-        }
-        .mapping-highlight.backend {
-            color: #60a5fa; /* soft blue for backend */
-            background: rgba(59, 130, 246, 0.1);
-            border-color: rgba(59, 130, 246, 0.15);
-        }
-        .mapping-image-name {
-            font-weight: 600;
-            color: var(--color-text-primary);
-        }
-    </style>
+    <link rel="stylesheet" href="assets/css/styles.css?v=6">
 </head>
 
 <body>
-    <!-- Background Gradient Overlay & Grid -->
-    <div class="bg-grid"></div>
-    <div class="bg-radial"></div>
+    <a class="skip-link" href="#content">Skip to content</a>
 
-    <!-- Navigation Header -->
-    <header class="main-header scrolled" id="header">
-        <div class="nav-container">
-            <a href="index.html" class="brand-logo">
-                <span class="brand-text">Gabriel<span class="accent-dot">.</span>Chacón</span>
+    <header class="site-header is-solid" id="header">
+        <div class="container site-header__bar">
+            <a href="index.html" class="brand" aria-label="Gabriel Chacón — portfolio home">
+                <span class="brand__name">Gabriel<span class="brand__dot">.</span>Chacón</span>
+                <span class="brand__tag">Systems · Backend · AI</span>
             </a>
-
-            <div class="nav-actions">
-                <a href="index.html#portfolio-tabs" class="cta-btn-header" style="background: var(--bg-tertiary); border: 1px solid var(--color-glass-border); color: var(--color-text-primary); box-shadow: none;">
-                    ← Back to Portfolio
-                </a>
+            <div class="site-header__actions">
+                <a href="index.html#projects" class="btn btn--ghost btn--sm btn--keep"><span class="i i--arrow-l"></span>All projects</a>
             </div>
         </div>
     </header>
 
-    <!-- Main Content Area -->
-    <main style="padding-bottom: 80px;">
-        <!-- Project Detail Header / Hero -->
-        <section class="project-detail-header">
-            <div class="section-container">
-                <div class="project-detail-meta">
-                    <span class="badge-tag primary">FastAPI</span>
-                    <span class="badge-tag secondary">React</span>
-                    <span class="badge-tag">PostgreSQL</span>
-                    <span class="badge-tag">Docker</span>
-                </div>
-                <h1 class="project-detail-title text-gradient">SYS-GEST-CLINIC</h1>
-                <p class="project-detail-subtitle">
-                    A comprehensive and premium digital solution designed to optimize and automate schedule control, patient records, and real-time operational reports in physical therapy and rehabilitation clinics.
-                </p>
+    <main id="content">
+        <section class="band case-hero">
+            <div class="hero__grid" aria-hidden="true"></div>
+            <div class="container">
+                <nav class="breadcrumb label" aria-label="Breadcrumb">
+                    <a href="index.html">Portfolio</a><span aria-hidden="true">/</span>
+                    <a href="index.html#projects">Projects</a><span aria-hidden="true">/</span>
+                    <span aria-current="page">SYS-GEST-CLINIC</span>
+                </nav>
 
-                <div class="project-detail-ctas">
-                    <a href="https://github.com/IsraelRamirezMorales/SYS-GEST-CLINIC.git" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-                        <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
-                        </svg>
-                        View GitHub Repository
-                    </a>
-                    <a href="index.html#portfolio-tabs" class="btn btn-outline">
-                        ← Return to Portfolio
-                    </a>
+                <div class="case-hero__head">
+                    <div>
+                        <p class="eyebrow"><span class="eyebrow__index">Case 03</span>Clinical management · production</p>
+                        <h1 class="case-hero__title">SYS-GEST-CLINIC</h1>
+                        <p class="lead case-hero__lead">A comprehensive digital solution designed to optimize and automate schedule control, patient records, and real-time operational reports in physical therapy and rehabilitation clinics.</p>
+                        <div class="btn-row case-hero__actions">
+                            <a href="https://github.com/IsraelRamirezMorales/SYS-GEST-CLINIC.git" target="_blank" rel="noopener noreferrer" class="btn btn--primary">
+                                <svg class="icon icon--fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                                View GitHub repository
+                            </a>
+                        </div>
+                    </div>
+                    <div class="case-hero__side">
+                        <dl class="specs">
+                            <div><dt>Role</dt><dd>Backend Developer &amp; Systems Architect</dd></div>
+                            <div><dt>Team</dt><dd>2 developers</dd></div>
+                            <div><dt>Deployment</dt><dd>Real client environment</dd></div>
+                        </dl>
+                        <ul class="chips">
+                            <li class="chip">FastAPI</li>
+                            <li class="chip">React</li>
+                            <li class="chip">PostgreSQL</li>
+                            <li class="chip">Docker</li>
+                        </ul>
+                    </div>
                 </div>
-                <p style="margin-top: 20px; font-size: 0.9rem; color: var(--color-text-muted); max-width: 700px; margin-left: auto; margin-right: auto; line-height: 1.5;">
-                    <em><strong>Note:</strong> The GitHub repository is hosted by my teammate. Because this project was deployed to a real production environment, we modified the frontend with client authorization for confidentiality purposes to showcase it in our portfolios. As detailed below, my teammate handled those frontend changes while I focused on the backend architecture.</em>
-                </p>
+                <p class="case-hero__note"><strong>Note</strong>The GitHub repository is hosted by my teammate. Because this project was deployed to a real production environment, we modified the frontend with client authorization for confidentiality purposes to showcase it in our portfolios. As detailed below, my teammate handled those frontend changes while I focused on the backend architecture.</p>
+
+                <div class="case-gallery" data-reveal>
+                    <div class="carousel carousel--mobile" data-carousel>
+                        <div class="frame">
+                            <div class="frame__bar">
+                                <div class="frame__dots" aria-hidden="true"><i></i><i></i><i></i></div>
+                                <span class="frame__url">sys-gest-clinic / mobile</span>
+                                <span class="carousel__count" aria-live="polite"></span>
+                            </div>
+                            <div class="carousel__viewport">
+                                <ul class="carousel__track" aria-label="SYS-GEST-CLINIC screenshots">
+                                    <li class="carousel__slide" data-caption="Login"><img src="assets/respository%20images/Gestion%20clinica/LOGIN.png" alt="SYS-GEST-CLINIC login screen" width="428" height="932"></li>
+                                    <li class="carousel__slide" data-caption="Main dashboard"><img src="assets/respository%20images/Gestion%20clinica/HOME%20PAGE.png" alt="SYS-GEST-CLINIC main dashboard" width="430" height="930"></li>
+                                    <li class="carousel__slide" data-caption="Clinical calendar"><img src="assets/respository%20images/Gestion%20clinica/CALENDARIO.png" alt="SYS-GEST-CLINIC clinical calendar" width="429" height="930"></li>
+                                    <li class="carousel__slide" data-caption="Reports &amp; statistics"><img src="assets/respository%20images/Gestion%20clinica/REGISTROS.png" alt="SYS-GEST-CLINIC reports and statistics" width="429" height="928" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Add new patient"><img src="assets/respository%20images/Gestion%20clinica/Agregar%20un%20paciente.png" alt="SYS-GEST-CLINIC add new patient form" width="480" height="945" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="My patients"><img src="assets/respository%20images/Gestion%20clinica/mis%20pacientes.png" alt="SYS-GEST-CLINIC my patients directory" width="464" height="951" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="All patients view"><img src="assets/respository%20images/Gestion%20clinica/vista%20de%20todos%20mis%20pacientes.png" alt="SYS-GEST-CLINIC full patients view" width="480" height="950" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Initial clinical notes"><img src="assets/respository%20images/Gestion%20clinica/Notas%20iniciales%20del%20paciente.png" alt="SYS-GEST-CLINIC initial clinical notes" width="478" height="950" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="PDF export dialog"><img src="assets/respository%20images/Gestion%20clinica/ventana%20emergente%20de%20pdf.png" alt="SYS-GEST-CLINIC PDF export dialog" width="466" height="953" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Exported PDF report"><img src="assets/respository%20images/Gestion%20clinica/pdf%20exportado.png" alt="SYS-GEST-CLINIC exported PDF report" width="816" height="890" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Profile photo · webcam"><img src="assets/respository%20images/Gestion%20clinica/Cambiar%20foto%20de%20perfil.png" alt="SYS-GEST-CLINIC profile picture capture with webcam" width="484" height="951" loading="lazy"></li>
+                                    <li class="carousel__slide" data-caption="Validation &amp; errors"><img src="assets/respository%20images/Gestion%20clinica/manejo%20de%20errores.png" alt="SYS-GEST-CLINIC error handling and validations" width="469" height="451" loading="lazy"></li>
+                                </ul>
+                                <button type="button" class="carousel__nav carousel__nav--prev" data-carousel-prev aria-label="Previous images"><span class="i i--arrow-l"></span></button>
+                                <button type="button" class="carousel__nav carousel__nav--next" data-carousel-next aria-label="Next images"><span class="i i--arrow-r"></span></button>
+                            </div>
+                        </div>
+                        <div class="carousel__footer">
+                            <p class="carousel__caption">Mobile-first interface · 12 screens</p>
+                            <div class="carousel__progress"></div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
 
-        <!-- Project Grid Details -->
-        <section style="padding-top: 0;">
-            <div class="section-container">
-                <div class="project-detail-grid centered-layout">
+        <section class="band section">
+            <div class="container">
+                <div class="project-detail-grid">
                     
                     <!-- Left Column: Media & Core Info -->
                     <div class="detail-main-column">
@@ -289,17 +142,6 @@
                                         <li><strong>Role Integration:</strong> Unifies administrative management and medical roles into a single secure access workflow.</li>
                                     </ul>
                                 </div>
-                            </div>
-
-                            <!-- Interactive Screenshot Gallery -->
-                            <div class="gallery-container" style="margin-top: 40px; margin-bottom: 40px;">
-                                <button class="gallery-nav prev" id="btn-prev">❮</button>
-                                <div class="gallery-main">
-                                    <div class="image-click-zone left" id="zone-prev"></div>
-                                    <div class="image-click-zone right" id="zone-next"></div>
-                                    <img id="main-gallery-image" src="assets/respository images/Gestion clinica/LOGIN.png" alt="Login Screen">
-                                </div>
-                                <button class="gallery-nav next" id="btn-next">❯</button>
                             </div>
 
                             <!-- Modules & Functionality -->
@@ -340,6 +182,7 @@
                                             <p>Allows doctors and administrators to generate structured, professional PDF documents. Features an interactive modal to customize the data to be exported (such as complete medical history, notes, or patient progress summaries), ready for printing or digital sharing.</p>
                                         </div>
                                     </div>
+                                </div>
                             </div>
 
                             <!-- Mapeo Visual del Sistema y del Repositorio -->
@@ -484,9 +327,9 @@
                                 </svg>
                                 Technologies Used
                             </h3>
-                            <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 15px;">
-                                <span class="tag" style="background: rgba(139, 92, 246, 0.1); color: #c084fc; border-color: rgba(139, 92, 246, 0.2);">FastAPI</span>
-                                <span class="tag" style="background: rgba(59, 130, 246, 0.1); color: #60a5fa; border-color: rgba(59, 130, 246, 0.2);">React JS</span>
+                            <div class="tag-list">
+                                <span class="tag">FastAPI</span>
+                                <span class="tag">React JS</span>
                                 <span class="tag">PostgreSQL</span>
                                 <span class="tag">Docker</span>
                                 <span class="tag">Python 3.12</span>
@@ -506,15 +349,15 @@
                                 </svg>
                                 Local Orchestration
                             </h3>
-                            <div class="detail-description" style="font-size: 0.95rem;">
+                            <div class="detail-description">
                                 <p>The services are containerized to eliminate version conflicts and ease deployment workflows.</p>
                                 
-                                <p style="margin-top: 15px; margin-bottom: 5px;">Compile and spin up containers in detached mode:</p>
+                                <p>Compile and spin up containers in detached mode:</p>
                                 <div class="command-block">
                                     <span class="command-text" id="cmd-docker">docker-compose up --build -d</span>
                                     <button class="command-btn" id="btn-docker" onclick="copyCommand('cmd-docker', 'btn-docker')">Copy</button>
                                 </div>
-                                <p style="font-size: 0.85rem; color: var(--color-text-muted);">
+                                <p class="detail-note">
                                     Note: This automatically initializes the local PostgreSQL database (<code>sysgest_db</code>), maps backend REST APIs on port <code>8001</code>, and serves the frontend on port <code>5174</code>. Initial SQL seed structures are run automatically.
                                 </p>
                             </div>
@@ -548,89 +391,20 @@
         </section>
     </main>
 
-    <!-- Footer Area -->
-    <footer class="main-footer">
-        <div class="footer-container">
-            <div class="footer-bottom">
-                <p class="copyright">&copy; 2026 Gabriel Chacón. All rights reserved.</p>
-                <div class="footer-links">
-                    <a href="https://github.com/GabrielChaconA" target="_blank" rel="noopener noreferrer">GitHub</a>
-                    <a href="https://www.linkedin.com/in/gabriel-chac%C3%B3n-arellano-29ab29257/" target="_blank"
-                        rel="noopener noreferrer">LinkedIn</a>
-                    <a href="index.html" rel="noopener noreferrer">Portfolio</a>
+    <footer class="band site-footer site-footer--compact">
+        <div class="container">
+            <div class="site-footer__meta">
+                <p>&copy; 2026 Gabriel Chacón. All rights reserved.</p>
+                <div class="site-footer__meta-links">
+                    <a href="https://github.com/GabrielChaconA" target="_blank" rel="noopener noreferrer">GitHub <span class="i i--arrow-ur"></span></a>
+                    <a href="https://www.linkedin.com/in/gabriel-chac%C3%B3n-arellano-29ab29257/" target="_blank" rel="noopener noreferrer">LinkedIn <span class="i i--arrow-ur"></span></a>
+                    <a href="index.html">Portfolio</a>
                 </div>
             </div>
         </div>
     </footer>
 
-    <!-- Interactive Script -->
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            // Interactive Gallery Logic
-            const mainImg = document.getElementById('main-gallery-image');
-            const btnPrev = document.getElementById('btn-prev');
-            const btnNext = document.getElementById('btn-next');
-            const zonePrev = document.getElementById('zone-prev');
-            const zoneNext = document.getElementById('zone-next');
-
-            const images = [
-                { src: 'assets/respository images/Gestion clinica/LOGIN.png', alt: 'Login Screen' },
-                { src: 'assets/respository images/Gestion clinica/HOME PAGE.png', alt: 'Main Dashboard' },
-                { src: 'assets/respository images/Gestion clinica/CALENDARIO.png', alt: 'Clinical Calendar' },
-                { src: 'assets/respository images/Gestion clinica/REGISTROS.png', alt: 'Clinical Reports & Statistics' },
-                { src: 'assets/respository images/Gestion clinica/Agregar un paciente.png', alt: 'Add New Patient' },
-                { src: 'assets/respository images/Gestion clinica/mis pacientes.png', alt: 'My Patients Directory' },
-                { src: 'assets/respository images/Gestion clinica/vista de todos mis pacientes.png', alt: 'Full Patients View' },
-                { src: 'assets/respository images/Gestion clinica/Notas iniciales del paciente.png', alt: 'Initial Clinical Notes' },
-                { src: 'assets/respository images/Gestion clinica/ventana emergente de pdf.png', alt: 'PDF Export Dialog' },
-                { src: 'assets/respository images/Gestion clinica/pdf exportado.png', alt: 'Exported PDF Report' },
-                { src: 'assets/respository images/Gestion clinica/Cambiar foto de perfil.png', alt: 'Change Profile Picture & Webcam' },
-                { src: 'assets/respository images/Gestion clinica/manejo de errores.png', alt: 'System Error Handling & Validations' }
-            ];
-
-            let currentIndex = 0;
-
-            const changeImage = (newIndex) => {
-                if (newIndex < 0) newIndex = images.length - 1;
-                if (newIndex >= images.length) newIndex = 0;
-                currentIndex = newIndex;
-
-                mainImg.style.opacity = '0';
-                setTimeout(() => {
-                    mainImg.src = images[currentIndex].src;
-                    mainImg.alt = images[currentIndex].alt;
-                    mainImg.style.opacity = '1';
-                }, 200);
-            };
-
-            btnPrev.addEventListener('click', () => changeImage(currentIndex - 1));
-            btnNext.addEventListener('click', () => changeImage(currentIndex + 1));
-            zonePrev.addEventListener('click', () => changeImage(currentIndex - 1));
-            zoneNext.addEventListener('click', () => changeImage(currentIndex + 1));
-        });
-
-        // Copy command block function
-        function copyCommand(elementId, buttonId) {
-            const textToCopy = document.getElementById(elementId).innerText;
-            navigator.clipboard.writeText(textToCopy).then(() => {
-                const btn = document.getElementById(buttonId);
-                const originalText = btn.innerText;
-                btn.innerText = 'Copied!';
-                btn.style.background = 'var(--color-accent-emerald)';
-                btn.style.borderColor = 'var(--color-accent-emerald)';
-                btn.style.color = '#ffffff';
-
-                setTimeout(() => {
-                    btn.innerText = originalText;
-                    btn.style.background = '';
-                    btn.style.borderColor = '';
-                    btn.style.color = '';
-                }, 1500);
-            }).catch(err => {
-                console.error('Error copying text: ', err);
-            });
-        }
-    </script>
+    <script src="assets/js/script.js?v=6"></script>
 </body>
 
 </html>
